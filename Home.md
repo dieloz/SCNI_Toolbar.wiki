@@ -1,5 +1,3 @@
-Welcome to the SCNI_Toolbox wiki!
-
 The SCNI Toolbar is a library of Matlab functions and graphical user interfaces that provide researchers with a simple and intuitive method of loading, editing, and saving parameters for a variety of hardware systems involved in neurophysiology and neuroimaging experiments. Currently supported systems include:
 
 Visual stimulus presentation:
@@ -14,3 +12,5 @@ Neurophysiology recording:
 Behavioural control:
 * SR Research EyeLink
 * 
+
+![SCNI Toolbar](https://user-images.githubusercontent.com/7523776/28806598-f6078df4-763e-11e7-8d4a-e6a2b8e97e10.png)
