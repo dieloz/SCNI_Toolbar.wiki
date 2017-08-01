@@ -1,0 +1,16 @@
+Welcome to the SCNI_Toolbox wiki!
+
+The SCNI Toolbar is a library of Matlab functions and graphical user interfaces that provide researchers with a simple and intuitive method of loading, editing, and saving parameters for a variety of hardware systems involved in neurophysiology and neuroimaging experiments. Currently supported systems include:
+
+Visual stimulus presentation:
+* PsychToolbox
+* DataPixx
+* PLDAPS
+
+Neurophysiology recording:
+* Tucker Davis Technologies OpenEx and Synapse
+* Open Ephys
+
+Behavioural control:
+* SR Research EyeLink
+* 
