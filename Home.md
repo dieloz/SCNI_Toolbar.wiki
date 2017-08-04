@@ -1,4 +1,4 @@
-The SCNI Toolbar is a library of Matlab / GNU Octave functions and graphical user interfaces (GUIs) that provide researchers with a simple and intuitive method of loading, editing, and saving parameters for a variety of systems involved in neurophysiology and neuroimaging experiments. Currently supported systems include:
+The SCNI Toolbar is a library of Matlab / GNU Octave functions and graphical user interfaces (GUIs) that provide researchers with a simple and intuitive method of loading, editing, and saving parameters for a variety of systems involved in visual neurophysiology and neuroimaging experiments. Currently supported systems include:
 
 Visual stimulus presentation:
 * PsychToolbox
