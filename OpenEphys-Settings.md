@@ -1,0 +1,1 @@
+The OpenEPhys Settings window enables users to configure parameters for communication with open-source neurophysiological recording hardware and software from Open Ephys. 
