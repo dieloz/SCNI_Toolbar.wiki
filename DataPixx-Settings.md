@@ -4,6 +4,24 @@ The Datapixx Settings window enables users to easily load, edit, and save channe
 
 ***
 
+## Top panel
+
+The top panel contains 5 control elements. On the right hand side, coloured boxes indicate whether: 
+1. The Datapixx Matlab functions are saved to the Matlab path on the local machine
+2. The DataPixx2 hardware is connected and powered on
+3. The DataPixx2's digital out is connected directly to a TDT RZ2's digital in, via DB25 cable
+
+The first two states are automatically detected when the GUI window is opened. The third is user selectable via the tickbox to the left. Selecting TDT connection automatically assigns digital out channels 9-23 to TDT, and overrides assignment of those channels to any other output.
+
+The two toggle buttons below the VPixx logo are used to select whether video and audio signals are being routed through the DataPixx2 hardware or not. As of 2017, the DataPixx2's DVI-D input is not capable of handling resolutions above 1080p at 60Hz, and even at that resolution, it is not capable of displaying full color images with gaze position overlay for the experimenter. For this reason, the default setting is for video signal to bypass the DataPixx2.
+
+## Data panels
+
+The edit box on each of the analog panels allows for the user to set a default ADC or DAC sample rate (samples per second). For each available channel, the drop-down menus allow the user to either:
+1. select one of the pre-existing input/output types (the channel number will turn green)
+2. select 'none' to indicate not to use the channel (the channel number will turn grey)
+3. select 'add new' to add a new input/output type to the drop-down menu
+
 ## Hardware I/O
 
 The analog and digital inputs and outputs are accessed through 3 female DB25 connectors located on the rear panel of the DataPixx2. The pin outs for these connectors are provided in the DataPixx2 manual and shown in the tables below:
