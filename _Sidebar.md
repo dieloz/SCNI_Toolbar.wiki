@@ -2,16 +2,9 @@
 
 ### [Wiki home](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki)
 
-### Actions
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Play.png" alt="Run" width="30" height="30"/>  [Run experiment]<br>
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/SpeakerOn.png" alt="TDT" width="30" height="30"/>  [Audio]<br>
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Liquid.png" alt="Reward" width="30" height="30"/>  [Reward]<br>
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Penalty.png" alt="Penalty" width="30" height="30"/>  [Penalty]<br>
+<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Play.png" alt="Run" width="30" height="30"/> Actions
 
-### Modes
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/EPI.png" alt="Training" width="30" height="30"/>  [Training]<br>
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Sleep.png" alt="Time out" width="30" height="30"/>  [Time out]<br>
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Debug.png" alt="Debug" width="30" height="30"/>  [Debug]<br>
+<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Debug.png" alt="Debug" width="30" height="30"/>  Modes
 
 ### Settings
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Display.png" alt="Display" width="30" height="30"/>  [Display settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Display-Settings) <br>
