@@ -1,17 +1,19 @@
 The SCNI Toolbar is a library of Matlab / GNU Octave functions and graphical user interfaces (GUIs) that provide researchers with a simple and intuitive method of loading, editing, and saving parameters for a variety of systems involved in visual neurophysiology and neuroimaging experiments. Currently supported systems include:
 
 ### Visual stimulus presentation:
-* PsychToolbox
-* DataPixx
-* PLDAPS
+* [PsychToolbox 3](http://psychtoolbox.org/)
+* [DataPixx2](http://vpixx.com/products/tools-for-vision-sciences/display-drivers/datapixx2/)
+* [PLDAPS](https://github.com/HukLab/PLDAPS)
+* [Blender game engine](https://www.blender.org/) (...Coming soon)
+* [Unity game engine](https://unity3d.com/) (...Coming soon)
 
 ### Neurophysiology recording:
-* Tucker Davis Technologies OpenEx and Synapse
-* Open Ephys
+* [Tucker Davis Technologies (OpenEx and Synapse)](http://www.tdt.com/Synapse/index.html)
+* [Open Ephys](http://www.open-ephys.org/gui/)
 
 ### Behavioural control:
-* SR Research EyeLink
-* 
+* [SR Research EyeLink](http://www.sr-research.com/)
+* [OptiTrack Motive](http://optitrack.com/products/motive/) (...Coming soon)
 
 ![SCNI Toolbar](https://user-images.githubusercontent.com/7523776/28806598-f6078df4-763e-11e7-8d4a-e6a2b8e97e10.png)
 
