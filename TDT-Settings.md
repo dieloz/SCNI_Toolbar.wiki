@@ -1,0 +1,1 @@
+The TDT Settings window enables users to configure parameters for communication with neurophysiological recording hardware and software from Tucker Davis Technologies (TDT). 
