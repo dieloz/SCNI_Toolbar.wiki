@@ -9,9 +9,6 @@ The Datapixx Settings window enables users to easily load, edit, and save channe
 The analog and digital inputs and outputs are accessed through 3 female DB25 connectors located on the rear panel of the DataPixx2. The pin outs for these connectors are provided in the DataPixx2 manual and shown in the tables below:
 
 
-
-
-
 <table>
   <tr>
   <th>
