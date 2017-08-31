@@ -1,18 +1,21 @@
 * [SCNI Toolbar](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki)
 
-Actions
+### Actions
 * [Run experiment]
 * [Audio]
 * [Reward]
 
-Modes
+### Modes
 * [Training]
 * [Time out]
 * [Debug]
 
-Settings
-
+### Settings
 * [Display settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Display-Settings)
 * [DataPixx settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/DataPixx-Settings)
 * [TDT settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/DataPixx-Settings)
 * [Open EPhys settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/DataPixx-Settings)
+
+### Sub-functions
+* [TCP/ UDP communication]
+* []
