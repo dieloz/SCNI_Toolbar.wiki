@@ -15,8 +15,8 @@
 * [Photodiode settings]
 * [Eye tracking settings]
 * [DataPixx settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/DataPixx-Settings)
-* [TDT settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/DataPixx-Settings)
-* [Open EPhys settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/DataPixx-Settings)
+* [TDT settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/TDT-Settings)
+* [Open EPhys settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/OpenEphys-Settings)
 
 ### Sub-functions
 * [TCP/ UDP communication]
