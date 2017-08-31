@@ -2,9 +2,9 @@
 
 ### [Wiki home](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki)
 
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Play.png" alt="Run" width="30" height="30"/> Actions
+<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Play.png" alt="Run" width="30" height="30"/> [Actions](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Actions)
 
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Debug.png" alt="Debug" width="30" height="30"/>  Modes
+<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Debug.png" alt="Debug" width="30" height="30"/>  [Modes](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Modes)
 
 ### Settings
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Display.png" alt="Display" width="30" height="30"/>  [Display settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Display-Settings) <br>
