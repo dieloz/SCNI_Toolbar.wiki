@@ -25,9 +25,9 @@ As of 2018, the SCNI uses Windows PCs (SCNI-XXX-NeuroPhys) for neurophysiologica
 2.	Open the VS solution file Builds\Visualstudio2013\Plugins\Plugins.sln
 3.	Select the appropiate architecture and release mode that matches the one the GUI was built with.
 4.	Either build the complete solution to generate all plugins or build specific projects to compile individual plugins. Installing the eCube API will allow you to build the eCube plugin without errors. Depending on the version of Windows, you may still see some errors that can be fixed by manually registering the DLL in a command prompt with admin rights:
-•	cd \Windows\SysWOW64
-•	regSvr32 "C:\Program Files (x86)\EcubeAPI\ecubeapi32.dll"
-•	regSvr32 "C:\Program Files (x86)\EcubeAPI\ecubeapi64.dll"
+* cd \Windows\SysWOW64
+* regSvr32 "C:\Program Files (x86)\EcubeAPI\ecubeapi32.dll"
+* regSvr32 "C:\Program Files (x86)\EcubeAPI\ecubeapi64.dll"
 
 1.	If you would now like to have a "built and unchanging" version of the GUI, e.g. for other users of the machine/rig, copy the contents of the "Release" or "Release64" folder to an appropriate spot on your Desktop, in the Program Files folder, etc. You will also need to copy over the "Resources" folder from the source download, which includes things like the bitfile that needs to be downloaded to the FPGA.
 Now you can both use the GUI and make changes to the source code. We recommend reading through the developer documentation before doing so.
@@ -36,10 +36,10 @@ Any changes you commit can be synced with your GitHub repository through the Git
 
 ### 1.3. 64bit Build Notes
 To build the 64 bit Windows version of the GUI
-•	Either of the 64bit configurations (Debug64 or Release64) must be selected. "Release|x64" will build, but then the Plugins will not. "Release64|x64"  will.
-•	BUT, when building the Plugins, "Release64|x64" will not be available, and you will choose "Release|x64" instead.
-•	x64 architecture must me selected either from the configuration manager or the "Solution Platforms" combo box (if enabled in your workspace).
-•	The binaries will be placed on a different folder than their 32bit counterparts
+* Either of the 64bit configurations (Debug64 or Release64) must be selected. "Release|x64" will build, but then the Plugins will not. "Release64|x64"  will.
+* BUT, when building the Plugins, "Release64|x64" will not be available, and you will choose "Release|x64" instead.
+* x64 architecture must me selected either from the configuration manager or the "Solution Platforms" combo box (if enabled in your workspace).
+* The binaries will be placed on a different folder than their 32bit counterparts
 
 ---
 
@@ -56,11 +56,14 @@ According to [Aaron Cuevas](http://www.open-ephys.org/people/) (core technical s
 
 The solution is to deselect that channel from recording. Figure 2 lists the steps required for disabling this dummy channel in the GUI.
 
+<img src="https://user-images.githubusercontent.com/7523776/29940230-95b5c07a-8e5c-11e7-8c18-a05759cfb2b3.png" alt="Network Events module fix" width="800" height="400"/><caption>Figure 2. Network Events plugin settings. A) i) Click the vertical bars to the right of the Newtwork Events plugin box in order to expand the box. ii) Select the ‘PARAM’ button, iii) Select the ‘none’ button to turn off both params. B) i) In the ‘MERGER’ plugin box, select the arrow that stems from the newtork events plugin. ii) Right click on the header of the merger plugin (where it says ‘MERGER’). iii) Deselect the ‘Continuous’ option – the tick mark next to it should disappear</caption>
+
+
 ---
 
-## 3.0. Installing ZeroMQ on the client (Ubuntu PC)
+## 3.0. Installing ZeroMQ on the client
 
-As of 2018, all visual stimulus presentation PCs used in the SCNI are running Ubuntu 16.04, Matlab R2016a, and are used to control stimulus presentation and timing using the DataPixx2 hardware and PsychToolbox extensions. 
+As of 2018, all visual stimulus presentation PCs (SCNI-XXX-DataPixx) used in the SCNI are running Ubuntu 16.04, Matlab R2016a (or later), and are used to control stimulus presentation and timing using the DataPixx2 hardware and PsychToolbox extensions. In order for these PCs to communicate with the Open Ephys GUI running on the neurophysiology PC, it is necessary to install ZeroMQ.
 
 ### Resources:
 * https://open-ephys.atlassian.net/wiki/display/OEW/Linux
