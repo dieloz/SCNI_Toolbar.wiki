@@ -25,9 +25,10 @@ As of 2018, the SCNI uses Windows PCs (SCNI-XXX-NeuroPhys) for neurophysiologica
 2.	Open the VS solution file Builds\Visualstudio2013\Plugins\Plugins.sln
 3.	Select the appropiate architecture and release mode that matches the one the GUI was built with.
 4.	Either build the complete solution to generate all plugins or build specific projects to compile individual plugins. Installing the eCube API will allow you to build the eCube plugin without errors. Depending on the version of Windows, you may still see some errors that can be fixed by manually registering the DLL in a command prompt with admin rights:
-* cd \Windows\SysWOW64
-* regSvr32 "C:\Program Files (x86)\EcubeAPI\ecubeapi32.dll"
-* regSvr32 "C:\Program Files (x86)\EcubeAPI\ecubeapi64.dll"
+
+    cd \Windows\SysWOW64
+    regSvr32 "C:\Program Files (x86)\EcubeAPI\ecubeapi32.dll"
+    regSvr32 "C:\Program Files (x86)\EcubeAPI\ecubeapi64.dll"
 
 1.	If you would now like to have a "built and unchanging" version of the GUI, e.g. for other users of the machine/rig, copy the contents of the "Release" or "Release64" folder to an appropriate spot on your Desktop, in the Program Files folder, etc. You will also need to copy over the "Resources" folder from the source download, which includes things like the bitfile that needs to be downloaded to the FPGA.
 Now you can both use the GUI and make changes to the source code. We recommend reading through the developer documentation before doing so.
@@ -71,13 +72,23 @@ As of 2018, all visual stimulus presentation PCs (SCNI-XXX-DataPixx) used in the
 * http://zeromq.org/intro:get-the-software
 
 ### 3.1 Install necessary tools
-* Make sure that libtool, pkg-config, build-essential, autoconf, and automake are installed.
-* Check whether uuid-dev package, uuid/e2fsprogs RPM or equivalent on your system is installed.
+* Make sure that libtool, pkg-config, build-essential, autoconf, and automake are installed:
+
+     sudo apt-get install libtool pkg-config build-essential autoconf automake
+     sudo apt-get install libzmq-dev
+
+* Check whether uuid-dev package, uuid/e2fsprogs RPM or equivalent on your system is installed:
+    
 * Unpack the .tar.gz source archive.
-* Run ./configure, followed by make.
-* To install ZeroMQ system-wide run sudo make install.
-* On Linux, run sudo ldconfig after installing ZeroMQ.
-To see configuration options, run ./configure --help. Read INSTALL for more detail
+
+     ./configure
+     make
+
+* To install ZeroMQ system-wide and see configuration options:
+
+     sudo make install
+     sudo ldconfig
+     ./configure --help
 
 ### 3.2. Install ZeroMQ
 To build from master on Linux and OS/X, in a terminal type:
@@ -88,5 +99,7 @@ To build from master on Linux and OS/X, in a terminal type:
 
 ### 3.3. Run the Matlab ZeroMQ compiler script
 * Clone (or copy from the Open Ephys directory) the Open EPhys GUI Matlab tools folder: https://github.com/open-ephys/GUI/tree/master/Resources/Matlab
-* In Matlab, run the compile_matlab_wrapper.m
+* In Matlab:
+
+    compile_matlab_wrapper.m
 
