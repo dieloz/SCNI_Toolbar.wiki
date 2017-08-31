@@ -22,5 +22,6 @@
 * [TCP/ UDP communication]
 * []
 
-### Installation
+### Installation Guides
 * [Open Ephys GUI](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/OpenEphys-Installation)
+* [DataPixx Tools]
