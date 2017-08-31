@@ -21,3 +21,6 @@
 ### Sub-functions
 * [TCP/ UDP communication]
 * []
+
+### Installation
+* [Open Ephys GUI](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/OpenEphys-Installation)
