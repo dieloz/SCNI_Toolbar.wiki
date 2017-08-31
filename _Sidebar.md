@@ -24,4 +24,5 @@
 
 ### Installation Guides
 * [Open Ephys GUI](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/OpenEphys-Installation)
+* [TDT Synapse](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/TDTsynapse-Installation)
 * [DataPixx Tools]
