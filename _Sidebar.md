@@ -26,3 +26,4 @@
 * [Open Ephys GUI](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/OpenEphys-Installation)
 * [TDT Synapse](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/TDTsynapse-Installation)
 * [DataPixx Tools]
+* [NIF Stereo Projector Calibration](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/NIF-Stereo-Projector-Calibration-Guide)
