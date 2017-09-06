@@ -1,6 +1,4 @@
-![SCNI Toolbar](https://user-images.githubusercontent.com/7523776/29939330-7a9c36d2-8e59-11e7-9f72-19291bdcd324.png)
-
-The SCNI Toolbar is a library of Matlab / GNU Octave functions and graphical user interfaces (GUIs) that provide researchers with a simple and intuitive method of loading, editing, and saving parameters for a variety of systems involved in visual neurophysiology and neuroimaging experiments. Currently supported systems include:
+The SCNI Toolbar is a library of Matlab / GNU Octave functions and graphical user interfaces (GUIs) that provide researchers with a simple and intuitive method of loading, editing, and saving parameters for a variety of systems involved in visual neurophysiology and neuroimaging experiments. It was developed by members of the Section on Cognitive Neurophysiology and Imaging (SCNI) at the National Institutes of Health. Supported systems include:
 
 ### Visual stimulus presentation:
 * [PsychToolbox 3](http://psychtoolbox.org/)
@@ -16,6 +14,8 @@ The SCNI Toolbar is a library of Matlab / GNU Octave functions and graphical use
 ### Behavioural control:
 * [SR Research EyeLink](http://www.sr-research.com/)
 * [OptiTrack Motive](http://optitrack.com/products/motive/) (...Coming soon)
+
+![SCNI Toolbar](https://user-images.githubusercontent.com/7523776/29939330-7a9c36d2-8e59-11e7-9f72-19291bdcd324.png)
 
 ## Requirements
 The SCNI toolbar GUIs are optimized for Matlab R2014b and later running on Ubuntu, which is the recommended system for running timing-critical visual neuroscience experiments. The functions should work correctly on Windows and OS X, but some formatting of the GUIs may be off.
