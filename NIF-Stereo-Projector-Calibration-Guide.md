@@ -21,41 +21,45 @@ Calibration of the projection image size, position, shape, focus, and luminance 
 
 This section briefly describes the projection and measurement equipment required for calibration of the projector systems in the NIF. PDFs of the equipment manuals should be located in the same directory as this document.
 
-•	**Navitar 2.75”-5.0” NuView Zoom lenses**
+* **Navitar 2.75”-5.0” NuView Zoom lenses**
 The Epson projectors are located approximately 3.05 m from the rear projection screen inside the bore of the scanner. The scanner bore is 0.4m in diameter, and the area visible to an animal inside the bore is further restricted by the headpost. Consequently, the projected image needs to be considerably smaller than would be typical 
 
-•	**Neutral density filters**
+* **Neutral density filters**
 The bright images projected by the Epsons are intended for large screens. Here, we instead focus the light onto a small area on the screen inside the bore, resulting in luminance intensities exceeding the limits of our photometer’s measurement capabilities (>1000cd/m2)! To compensate for this, we have attached neutral density (ND) filters, which are designed to attenuate luminance linearly across the spectrum. The strengths of neutral density filter available in the NIF are 0.9 ND (12.5% transmittance) and 0.6 ND (25% transmittance). The filters are fitted on the outside of the Navitar lens using custom-made plastic filter holders.
 
-### INFITEC filters
+* **INFITEC filters**
 In order to view the different interference filtered projector images in each eye, the viewer must wear a pair of INFITEC filter glasses. The curved glass filter lenses from three pairs of INFITEC Plus glasses have been removed and fitted into custom designed equipment:
-•	**Binocular monkey goggles**
-The binocular goggles attach to the front of the monkey chair, the same way as the regular mirror, and holds the components necessary for the monkey to view the screen inside the bore. A front surface mirror with adjustable angle reflects light from the rear-projected image on the screen, towards the monkey’s eyes. The light passes through the two INFITEC filters, and is split by a central septum that separates the two channels. Finally, it passes through of a pair of hot mirrors angled at 45 to the line of sight, and into the monkey’s eyes. The hot mirrors reflect infrared light from IR diodes located at the sides, off the eye, and back into the MR compatible cameras, also located at the sides. 
+
+<img src="https://user-images.githubusercontent.com/7523776/30132161-765d8abc-931d-11e7-9294-c299f86136a5.png" alt="INFITEC glasses" width="400">
+
+* **Binocular monkey goggles**
+The binocular goggles attach to the front of the monkey chair, the same way as the regular mirror, and holds the components necessary for the monkey to view the screen inside the bore. A first surface mirror ([Edmund Optics](https://www.edmundoptics.com/optics/optical-mirrors/flat-mirrors/First-Surface-Mirrors/)) with adjustable angle reflects light from the rear-projected image on the screen, towards the monkey’s eyes. The light passes through the two INFITEC filters, and is split by a central septum that separates the two channels. Finally, it passes through of a pair of hot mirrors angled at 45 to the line of sight ([Edmund Optics](https://www.edmundoptics.com/optics/optical-mirrors/specialty-mirrors/high-performance-hot-mirrors/)), and into the monkey’s eyes. The hot mirrors reflect infrared light from IR diodes located at the sides, off the eye, and back into the MR compatible camera(s) ([MRC](http://www.mrc-systems.de/en/products/mr-compatible-cameras)), also located at the sides. 
 
 <img src="https://user-images.githubusercontent.com/7523776/30132148-6c71a1f0-931d-11e7-8994-6a7674c8a184.png" alt="Binocular goggles" width="400"> <figcaption>A 3D render of the .stl file for 3D-printed binocular goggles for macaque fMRI.</figcaption>
 
-•	**Luminance calibration filters**
+* **Luminance calibration filters**
 In order to measure the luminance of the projected images as they will appear to the monkey, luminance measurements should be made through the INFITEC filters, and with both projectors turned on simultaneously. For this purpose, one of each filter has been fitted into holders that slot between the luminance probe and the test screen (Figure 3).
-•	**Spatial calibration binoculars**
+
+* **Spatial calibration binoculars**
 In order for users to check the spatial alignment of the projectors, one pair of INFITEC Plus glasses have been kept intact. These can be used alone, or in combination with a pair of binoculars, to view the projected images on the screen inside the bore.
 
-•	**Photometer: Konica-Minolta CA-210 Color Analyzer**
-o	CA-210 Universal measuring probe
+* **Photometer: Konica-Minolta CA-210 Color Analyzer**
+CA-210 Universal measuring probe
 
 <img src="https://user-images.githubusercontent.com/7523776/30132159-73848d7c-931d-11e7-930a-20da32b35eda.png" alt="Konica-Minolta CA-210" width="400"> <figcaption><b>Figure 2.</b> Konica-Minolta CA-210 Color Analyzer.</figcaption>
 
-•	**Distance measurement: Bosch DLR130**
+* **Distance measurement: Bosch DLR130**
 The Bosch DLR130 is a laser-based distance measurement device. It can be used to measure the exact distance from the projector to the screen (approximately 305cm), and then to place the test screen at the same distance, in order to make accurate luminance measurements outside of the magnet.
 
 ### 1.3.	Connections
-•	**Video Connections**
+* **Video Connections**
 Since the Epson projectors are located inside the RF shielded MR environment, they receive their DVI-D inputs through a pair of 40ft optical-fiber DVI cables, which run through the wave guide. At each end of each cable is an active (+5V DC) transmitter/ receiver that converts between the optical signal and the electrical DVI-D signal. This also reduces signal attenuation over the distance from the server room to the projectors.
 The source of the projector signal is the Nvidia GeForce GFX 650Ti graphics board installed in the Stereo_Stim workstation. Specifically, HDMI and/or DVI outputs from the graphics card are sent to a pair of StarTech ST122DVIA active DVI-splitters (each requiring 9V DC input), which split each output between one projector and one console room display. 
 
-•	**Network Connections**
+* **Network Connections**
 The Epson projectors feature browser-based control of basic remote functions (e.g. power on/ off). To allow these remote functions to be performed from the control room, each Epson projector must be connected to the network via the Ethernet port.
 
-•	**Serial Connections**
+* **Serial Connections**
 See section ‘3.2. Serial Connection’ below for information on serial connections between the photometer and the luminance measurement PC.
 
 ### 1.4.     Calibration setup
