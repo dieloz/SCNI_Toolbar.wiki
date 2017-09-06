@@ -156,3 +156,14 @@ In the control room:
 
 
 ### 3.5. Applying CLUTs during your experiment
+
+
+-----
+
+## References
+
+* Asaad, W.F., Santhanam, N., Mcclellan, S., and Freedman, D.J. (2013). High-performance execution of psychophysical tasks with complex visual stimuli in MATLAB. Journal of neurophysiology 109, 249.
+* Ban, H., and Yamamoto, H. (2013). A non–device-specific approach to display characterization based on linear, nonlinear, and hybrid search algorithms. Journal of vision 13, 20.
+* Brainard, D.H. (1997). The psychophysics toolbox. Spatial vision 10, 433-436.
+* Jorke, H., and Fritz, M. (2003). Infitec-a new stereoscopic visualisation tool by wavelength multiplex imaging. Proceedings of Electronic Displays 2003.
+* Pelli, D.G. (1997). The VideoToolbox software for visual psychophysics: Transforming numbers into movies. Spatial vision 10, 437-442.
