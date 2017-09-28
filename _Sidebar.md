@@ -27,3 +27,7 @@
 * [TDT Synapse](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/TDTsynapse-Installation)
 * [DataPixx Tools]
 * [NIF Stereo Projector Calibration](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/NIF-Stereo-Projector-Calibration-Guide)
+
+### Equipment Designs
+* [Eye-tracking Goggles](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Head-mounted-eye-tracking-with-3D-lenses)
+* [Microwire Electrode Parts]()
