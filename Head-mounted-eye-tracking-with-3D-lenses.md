@@ -9,6 +9,10 @@ The following parts were ordered:
 * Nylon 8-32 hex nuts ([McMaster-Carr](https://www.mcmaster.com/#94812a400/=18o12ll))
 * Steel socket cap screw, 3/8"-16 thread size, 1" long ([McMaster-Carr](https://www.mcmaster.com/#92196a624/=19c8gb5))
 * 1/4"-20 hex nuts ([McMaster-Carr](https://www.mcmaster.com/#92673a113/=19kwa98))
-* 1/4"-20 slotted tripod screws ([B&H Photo](https://www.bhphotovideo.com/c/product/1049142-REG/desmond_5_sach14_knurled_1_4_20_slotted_screws.html))
+* 1/4"-20 slotted tripod screws, 12mm long ([B&H Photo](https://www.bhphotovideo.com/c/product/1049142-REG/desmond_5_sach14_knurled_1_4_20_slotted_screws.html))
 * High-performance hot mirror, 45° AOI, 101 x 127mm ([Edmund Optics](https://www.edmundoptics.com/optics/optical-mirrors/hot-cold-mirrors/45deg-aoi-101-x-127mm-hot-mirror/))
-* 
+
+We removed the polarizing filters from pairs of LG AG-F310 passive 3D glasses that came with the TVs (although other brands of passive 3D glasses with circular polarization could also work). Alternatively, if you want to present stereoscopic stimulation but do not have a passive 3D display then you could use anaglyph color filters instead.
+
+The main part of the goggles is 3D printed. We initially used the SCNI's Form2 from FormLabs, using the black V2 resin. The geometry of the part is robust enough for this material to work, although it is relatively brittle and will not tolerate being dropped or bumped very well. For future, head-mounted iterations we will therefore explore the use of 3D printed carbon-PEEK, for added strength and potentially reduced weight.
+
