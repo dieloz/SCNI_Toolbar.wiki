@@ -1,8 +1,8 @@
 The SCNI uses EyeLink II video-based eye tracking systems from [SR Research](http://www.sr-research.com/EL_II.html). While these systems are now over a decade old, this earlier 'primate mount' design is the only model available that uses light-weight cameras that can be mounted close to the subject, or even head mounted. The SCNI also uses 55" LG 4K OLED televisions with passive 3D for visual stimulation. In order to display stimuli stereoscopically, polarizing filters must be held in front of each of the subject's eyes. To achieve both of these goals, we designed a simple pair of goggles that can be positioned in front of a head-fixed animal during vision experiments.
 
 For the initial design, we used the following equipment to suspend the goggles in front of the animal by mounting it to the animal's chair:
-* Manfrotto 244N variable-friction magic arm
-* Manfrotto 035RL super clamp 
+* Manfrotto 244N variable-friction magic arm ([B&H Photo](https://www.bhphotovideo.com/c/product/325444-REG/Manfrotto_244N_244N_Variable_Friction_Magic.html))
+* Manfrotto 035RL super clamp ([B&H Photo](https://www.bhphotovideo.com/c/product/546356-REG/Manfrotto_035RL_035RL_Super_Clamp_with.html))
 
 The following parts were ordered:
 * Nylon threaded rod, 8-32 ([McMaster-Carr](https://www.mcmaster.com/#standard-threaded-rods/=19kw5yo))
