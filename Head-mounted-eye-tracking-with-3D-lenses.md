@@ -1,5 +1,7 @@
 The SCNI uses EyeLink II video-based eye tracking systems from [SR Research](http://www.sr-research.com/EL_II.html). While these systems are now over a decade old, this earlier 'primate mount' design is the only model available that uses light-weight cameras that can be mounted close to the subject, or even head mounted. The SCNI also uses 55" LG 4K OLED televisions with passive 3D for visual stimulation. In order to display stimuli stereoscopically, polarizing filters must be held in front of each of the subject's eyes. To achieve both of these goals, we designed a simple pair of goggles that can be positioned in front of a head-fixed animal during vision experiments.
 
+![Goggles](https://user-images.githubusercontent.com/7523776/31058012-c1d97f7c-a6ba-11e7-82cc-edae84d1ec9e.jpg)
+
 ## Parts
 
 For the initial design, we used the following equipment to suspend the goggles in front of the animal by mounting it to the animal's chair:
