@@ -8,11 +8,11 @@ We designed our dome based on the designs of Australian 3D programmer [Paul Bour
 
 **1. Custom fiberglass hemispheric dome**
 
-We ordered a 6'4" diameter hemispheric fiberglass dome from [Architectural Fiberglass Inc.](http://www.fiberglass-afi.com/) (Model #A-139), which ships in 8 segments and must be assembled and finished. The four segments that made up the upper half of the dome were truncated at the line corresponding to +45 degrees elevation. On arrival, the segments were bolted together ([ - " hex bolts](https://www.mcmaster.com/)), the interior surface was caulked, plastered and painted with silver paint developed specifically for polarized 3D projection ([Goo Systems](http://goosystemsglobal.com/goo-product/ultra-silver-3d-and-high-extinction-3d/)).
+We ordered a 6'4" diameter hemispheric fiberglass dome from [Architectural Fiberglass Inc.](http://www.fiberglass-afi.com/) (Model #A-139), which ships in 8 segments and must be assembled and finished. The four segments that made up the upper half of the dome were truncated at the line corresponding to +45 degrees elevation. On arrival, the segments were bolted together ([3/8" - 2" grade 5 bolts](https://www.mcmaster.com/)), the interior surface was caulked, plastered and painted with silver paint developed specifically for polarized 3D projection ([Goo Systems](http://goosystemsglobal.com/goo-product/ultra-silver-3d-and-high-extinction-3d/)).
  
 **2. Front-surface Spherical Mirror**
 
-We ordered a 60cm diameter first surface half dome projection mirror from [Acril Convex Mirrors](http://www.acrilconvex.com.au/) based in Australia, although we subsequently learnt that []() based in Texas supply a similar product. These mirror surface is coated in a very thin polymer
+We ordered a 60cm diameter first surface half dome projection mirror from [Acril Convex Mirrors](http://www.acrilconvex.com.au/) based in Australia, although we subsequently learnt that [GoDome](http://www.go-dome.com/dome-products/newtonian-projection-system-2/go-vex/) based in Texas supply a similar product. These mirror surface is coated in a very thin polymer
 
 **3. Optoma HD37 Projector**
 
