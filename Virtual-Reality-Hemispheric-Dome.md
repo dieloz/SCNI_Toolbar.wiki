@@ -12,14 +12,16 @@ We ordered a 6'4" diameter hemispheric fiberglass dome from [Architectural Fiber
  
 **2. Front-surface Spherical Mirror**
 
-We ordered a 60cm diameter first surface half dome projection mirror from [Acril Convex Mirrors](http://www.acrilconvex.com.au/) based in Australia, although we subsequently learnt that [GoDome](http://www.go-dome.com/dome-products/newtonian-projection-system-2/go-vex/) based in Texas supply a similar product. These mirror surface is coated in a very thin polymer
+We ordered a 60cm diameter first surface half dome projection mirror from [Acril Convex Mirrors](http://www.acrilconvex.com.au/) based in Australia (although we've since learned that [GoDome](http://www.go-dome.com/dome-products/newtonian-projection-system-2/go-vex/) based in Texas supply a similar product). The mirror surface is coated in a very thin polymer to protect the delicate mirror, and the mirror should not be touched and cleaned only with air (no physical contact). 
 
 **3. Optoma HD37 Projector**
 
-There are several criteria to consider when selecting a suitable projector for dome projection. These are outlined in more detail on Paul Bourke's website [here](http://paulbourke.net/dome/faq.html#projectors). We wanted a projector with a minimum of 1920x1080 native resolution at 60Hz, and the capability of presenting stereoscopic 3D using passive polarizing filters. The HD37 from Optoma fitted all of the criteria.
+There are several criteria to consider when selecting a suitable projector for dome projection. These are outlined in more detail on Paul Bourke's website [here](http://paulbourke.net/dome/faq.html#projectors). We wanted a projector with a minimum of 1920x1080 native resolution at 60Hz, and the capability of presenting stereoscopic 3D using passive polarizing filters. The HD37 from Optoma fits all of the criteria since it has a VESA sync port for synchronizing stereoscopic 3D hardware (see below).
 
 **4. Volfoni Smart Crystal Pro, 3D polarization modulator**
 
 In order to keep active electronics away from the neural recording electrodes, we prefer to use passive stereoscopic 3D-presentation methods. A polarization modulator is a device that is placed in front of the projector lens and rapidly alternates the orientation of polarization. A subject wearing polarizing glasses will only see each frame in one eye at a time, but the alternation between the two eyes occurs fast enough for this to be imperceptible. We chose the Smart Crystal Pro from [Volfoni](https://volfoni.com/en/) as representing teh best value for money, but alternatives are available from companies such as [DepthQ](http://www.depthq.com/cinema3d.html), whose standard polarizer is offered by [VPixx](http://vpixx.com/products/tools-for-vision-sciences/3d/3dpolarizer/) for use with their ProPixx projector system.
 
+
+### Calibration and warp map calculation
 
