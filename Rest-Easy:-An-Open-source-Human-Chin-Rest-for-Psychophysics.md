@@ -14,23 +14,23 @@ The design was generated in the open-source CAD package [FreeCAD](https://www.fr
 **1) Custom produced plastic parts**
 Custom manufactured plastic parts will be the most expensive components, depending on the availability of local prototyping facilities. These parts will be in contact with the participant’s chin and forehead, so they need to be strong and comfortable against the skin. Here are some options for achieving this in descending order of cost:
 
-** 1)	Injection molding**
+**1)	Injection molding**
 This process involves the production of aluminium or steel molds for each of the parts, and then injecting plastic into them. As a result, it is a more expensive and time consuming option, but it allows for the use of a wider range of resins. It is only recommended for large batch production. 
 
-** 2)	CNC machining**
+**2)	CNC machining**
 This is a subtractive method using computer numerical control (CNC) equipment to cut away unwanted material. This means that CNC machining is possible on a wide range of materials, and to very high accuracy. 
 
-** 3)	Cast Urethane molding**
+**3)	Cast Urethane molding**
 Cast urethane has material properties similar to hard-tooled production plastics, but is quicker and cheaper than injection molding, making it ideal for low-volume production. High temperature ABS is a good option here for maximum tensile strength and a smooth black finish. The molded components of the commercially available HeadSpot are cast from GT-80R polyurethane, which is also an option.
 www.fusionpm.com: $100 (info@fusionpm.com)
 www.quickparts.com
 www.protolabs.com
 
-** 4)	3D printing**
+**4)	3D printing**
 The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal material for this purpose is ABS, although parts in contact with subjects’ skin will benefit from finishing in epoxy resin to create a smooth surface over the 3D printed layers.
 
-** 2) Commercially available parts**
+**2) Commercially available parts**
 
-** 1.	Aluminium profile**
+**1.	Aluminium profile**
 Extruded aluminium profile is easily available, it’s strong, light weight, easy to attach things to and is available in matt black. For the purpose of the RestEasy, it is recommended to use 20x20mm black anodized aluminium profile from [Misumi](http://www.misumiusa.com/CategoryImages/AluminumExtrusions/Extrusion-Browser.html):
 •	2 pieces x 20x20 3S: 60cm (or desired height)
