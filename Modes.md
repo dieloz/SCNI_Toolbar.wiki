@@ -12,3 +12,9 @@ This mode is used to give a subject a break from the task and the visual display
 
 ## Debug <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Debug.png" alt="Debug" width="30" height="30"/><br>
 This mode allows more diagnostic information about code performance to be printed to the Matlab command line. Since printing large quantities of text to the command line can be costly in terms of temporal performance, this mode should not be used during real data acquisition.
+
+## Stereoscopic <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Stereoscopic.png?raw=true" alt="Stereoscopic" width="30" height="30"/><br>
+This mode switches to whichever stereoscopic 3D presentation mode has been specified by Display Settings or within the currently running experiment. 
+
+## Virtual Reality <img src="" alt="Virtual reality" width="30" height="30"/><br>
+This mode switches to immersive 180 degree presentation for virtual reality environments such as head-mounted displays (e.g. Oculus Rift) or hemispheric projection domes.
