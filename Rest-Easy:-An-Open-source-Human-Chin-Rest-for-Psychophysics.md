@@ -22,9 +22,9 @@ This is a subtractive method using computer numerical control (CNC) equipment to
 
 **3)	Cast Urethane molding**
 Cast urethane has material properties similar to hard-tooled production plastics, but is quicker and cheaper than injection molding, making it ideal for low-volume production. High temperature ABS is a good option here for maximum tensile strength and a smooth black finish. The molded components of the commercially available HeadSpot are cast from GT-80R polyurethane, which is also an option.
-www.fusionpm.com: $100 (info@fusionpm.com)
-www.quickparts.com
-www.protolabs.com
+- www.fusionpm.com: $100 (info@fusionpm.com)
+- www.quickparts.com
+- www.protolabs.com
 
 **4)	3D printing**
 The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal material for this purpose is ABS, although parts in contact with subjects’ skin will benefit from finishing in epoxy resin to create a smooth surface over the 3D printed layers.
