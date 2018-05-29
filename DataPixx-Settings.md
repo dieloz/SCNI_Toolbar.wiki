@@ -10,10 +10,11 @@ The top panel contains 5 control elements. On the right hand side, coloured boxe
 1. The Datapixx Matlab functions are saved to the Matlab path on the local machine
 2. The DataPixx2 hardware is connected and powered on
 3. The DataPixx2's digital out is connected directly to a TDT RZ2's digital in, via DB25 cable
+4. The DataPixx2 is connected to an [SCNI Interface Box](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/SCNI-Interface-Box)
 
-The first two states are automatically detected when the GUI window is opened. The third is user selectable via the tickbox to the left. Selecting TDT connection automatically assigns digital out channels 9-23 to TDT, and overrides assignment of those channels to any other output.
+The first two states are automatically detected when the GUI window is opened. The third and fourth are user selectable via the tickbox to the left. Selecting TDT connection automatically assigns digital out channels 9-23 to TDT, and overrides assignment of those channels to any other output. Selecting an interface box connection automatically assigns analog input channels 0-5 to EyeLink II (per the internal wiring of the interface box), and reduces the total number of available digital input and output channels.
 
-The two toggle buttons below the VPixx logo are used to select whether video and audio signals are being routed through the DataPixx2 hardware or not. As of 2017, the DataPixx2's DVI-D input is not capable of handling resolutions above 1080p at 60Hz, and even at that resolution, it is not capable of displaying full color images with gaze position overlay for the experimenter. For this reason, the default setting is for video signal to bypass the DataPixx2.
+The two toggle buttons below the VPixx logo are used to select whether video and audio signals are being routed through the DataPixx2 hardware or not. As of 2018, the DataPixx2's DVI-D input is not capable of handling resolutions above 1080p at 60Hz, and even at that resolution, it is not capable of displaying full color images with gaze position overlay for the experimenter. For this reason, the default setting is for video signal to bypass the DataPixx2.
 
 ## Data panels
 
