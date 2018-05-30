@@ -4,7 +4,7 @@ In order to more efficiently and effectively route analog and digital signals wi
 * TDT RZ2 bioamp (2 x DB25 connectors)
 * Open Ephys board (4 x HDMI connectors)
 
-<img src="https://user-images.githubusercontent.com/7523776/40667086-4c2f693a-632f-11e8-8cf6-8d99cea20049.JPG" alt="SCNI Interface Box" width="900" height="200"/><caption>Figure 1. SCNI Interface Box</caption>
+<img src="https://user-images.githubusercontent.com/7523776/40667086-4c2f693a-632f-11e8-8cf6-8d99cea20049.JPG" alt="SCNI Interface Box" width="900" height="250"/><caption>Figure 1. SCNI Interface Box</caption>
 
 ---
 ## Circuit
