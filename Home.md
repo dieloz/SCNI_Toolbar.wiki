@@ -3,7 +3,7 @@ The SCNI Toolbar is a library of Matlab functions and graphical user interfaces 
 ### Visual stimulus presentation:
 * [PsychToolbox 3](http://psychtoolbox.org/)
 * [DataPixx2](http://vpixx.com/products/tools-for-vision-sciences/display-drivers/datapixx2/)
-* [PLDAPS](https://github.com/HukLab/PLDAPS)
+* [PLDAPS 4.2](https://github.com/HukLab/PLDAPS)
 * [Blender game engine](https://www.blender.org/) (...Coming soon)
 * [Unity game engine](https://unity3d.com/) (...Coming soon)
 
