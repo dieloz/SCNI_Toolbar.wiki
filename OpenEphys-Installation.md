@@ -10,7 +10,7 @@ As of 2018, the SCNI uses Windows PCs (SCNI-XXX-NeuroPhys) for neurophysiologica
 
 ### 1.1. Building from source
 1.	Create a GitHub account if you haven't already.
-2.	While logged into your account, go to https://github.com/open-ephys/plugin-GUI and click the "Fork" button in the upper right. You now have your own copy of the GUI repository. Any changes you make will only affect this copy. (More info on forking here.)
+2.	While logged into your account, go to https://github.com/open-ephys/plugin-GUI and click the "Fork" button in the upper right. You now have your own copy of the GUI repository. Any changes you make will only affect this copy. (More info on forking here.)
 3.	Make sure you have GitHub for Windows installed.
 4.	Install Microsoft Visual Studio 2013 if you haven't already.
 5.	Direct your browser to https://github.com/yourusername/plugin-GUI, where "yourusername" is replaced by your actual GitHub user name.
@@ -73,7 +73,8 @@ As of 2018, all visual stimulus presentation PCs (SCNI-XXX-DataPixx) used in the
 
 ### 3.1 Install necessary tools
 * Make sure that libtool, pkg-config, build-essential, autoconf, and automake are installed:
-
+     
+     ```
      sudo apt-get install libtool pkg-config build-essential autoconf automake
      sudo apt-get install libzmq-dev
 
@@ -81,11 +82,13 @@ As of 2018, all visual stimulus presentation PCs (SCNI-XXX-DataPixx) used in the
     
 * Unpack the .tar.gz source archive.
 
+     ```
      ./configure
      make
 
 * To install ZeroMQ system-wide and see configuration options:
 
+     ```
      sudo make install
      sudo ldconfig
      ./configure --help
@@ -101,5 +104,6 @@ To build from master on Linux and OS/X, in a terminal type:
 * Clone (or copy from the Open Ephys directory) the Open EPhys GUI Matlab tools folder: https://github.com/open-ephys/GUI/tree/master/Resources/Matlab
 * In Matlab:
 
-    compile_matlab_wrapper.m
+    ```
+     compile_matlab_wrapper.m
 
