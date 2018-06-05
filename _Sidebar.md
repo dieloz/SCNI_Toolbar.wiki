@@ -42,7 +42,8 @@ SCNI_movieclips<br>
 
 ### Equipment Designs
 * [EyeLink-DataPixx-Neurophys Interface Box](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/SCNI-Interface-Box)
-* [Eye-tracking Goggles](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Head-mounted-eye-tracking-with-3D-lenses)
+* [Head-FIXED Eye-tracking Goggles](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Eye-tracking-with-3D-lenses)
+* [Head-FREE Eye-tracking Goggles](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Head-mounted-eye-tracking-with-3D-lenses)
 * [Microwire Electrode Parts]()
 * [VR hemispheric dome](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Virtual-Reality-Hemispheric-Dome)
 * [RestEasy: human chin rest](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Rest-Easy:-An-Open-source-Human-Chin-Rest-for-Psychophysics)
