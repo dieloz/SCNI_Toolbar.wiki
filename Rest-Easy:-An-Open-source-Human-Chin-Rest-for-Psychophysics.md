@@ -27,7 +27,10 @@ Cast urethane has material properties similar to hard-tooled production plastics
 - www.protolabs.com
 
 **4)	3D printing**
-The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal material for this purpose is ABS, although parts in contact with subjects’ skin will benefit from finishing in epoxy resin to create a smooth surface over the 3D printed layers.
+The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers.
+- [Stratasys](https://www.stratasysdirect.com/) ABS
+- [Impossible Objects](http://impossible-objects.com/technology/) carbon-PEEK
+
 
 **2) Commercially available parts**
 
