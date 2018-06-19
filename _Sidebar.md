@@ -9,7 +9,11 @@
 ### Settings
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Display.png" alt="Display" width="30" height="30"/>   [Display settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Display-Settings) <br>
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Photodiode.png" alt="Photodiode" width="30" height="30"/>   [Photodiode settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Photodiode-Settings)<br>
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Eye.png" alt="EyeLink" width="30" height="30"/>   [Eye tracking settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Eyelink-Settings)<br>
+<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Eye.png" alt="EyeLink" width="30" height="30"/>   [Eye tracking settings]
+(https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Eyelink-Settings)<br>
+<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Liquid.png"
+alt="Reward" width="30" height="30"/>   [Reward settings]
+(https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Reward-Settings)<br>
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/DataPixx.png" alt="DataPixx" width="30" height="30"/>   [DataPixx settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/DataPixx-Settings)<br>
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/TDT.png" alt="TDT" width="30" height="30"/>   [TDT settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/TDT-Settings)<br>
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/OpenEphys.png" alt="OpenEphys" width="30" height="30"/>   [Open EPhys settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/OpenEphys-Settings)<br>
