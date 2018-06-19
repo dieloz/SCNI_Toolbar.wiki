@@ -3,10 +3,7 @@ In visual psychophysics experiments it is often critical for observers to mainta
 Fortunately, it is relatively easy to produce a chin rest of comparable strength and functionality at a fraction of the cost, without compromising aesthetics and with only minimal user assembly required. The open-source _RestEasy_ design is intended for those who lack either the funds, time, or access to a machine shop to design and produce their own chin rest. All component parts can be ordered online (see below) and fall into two categories: 
 
 **1) Commercially available components**
-These include machined, extruded, black-anodized aluminium profile, fittings, machine screws, plastic knobs, nuts and washers. These are available from many vendors worldwide, but for users based in the US they can be obtained from:
-- [Misumi](https://us.misumi-ec.com/)
-- [8020](https://www.8020.net/)
-- [McMaster-Carr](https://www.mcmaster.com/)
+These include machined, extruded, black-anodized aluminium profile, fittings, machine screws, plastic knobs, nuts and washers. These are available from many vendors worldwide, but for users based in the US, sources are listed below for [Misumi](https://us.misumi-ec.com/), [8020](https://www.8020.net/), and [McMaster-Carr](https://www.mcmaster.com/).
 
 **2) Custom designed plastic components**
 The design of the custom components was generated in the open-source CAD package [FreeCAD](https://www.freecadweb.org/), and the original file is provided to allow users to make alterations to fit their specific needs. Additionally, .STL (stereolithography) files ready for immediate 3D-printing can be [downloaded](https://www.thingiverse.com/thing:2968729), which can be sent to either your institution's machine shop or your nearest prototype manufacturer/ 3D-printing service (see links below) for production.
@@ -34,5 +31,28 @@ This process involves the production of aluminium or steel molds for each of the
 ### Commercially available parts
 
 **1.	Aluminium profile**
-Extruded aluminium profile is easily available, it’s strong, light weight, easy to attach things to and is available in matt black. For the purpose of the RestEasy, it is recommended to use 20x20mm black anodized aluminium profile from [Misumi](http://www.misumiusa.com/CategoryImages/AluminumExtrusions/Extrusion-Browser.html):
-•	2 pieces x 20x20 3S: 60cm (or desired height)
+Extruded aluminium profile is easily available, it’s strong, light weight, easy to attach things to and is available in matt black. For the purpose of the RestEasy, it is recommended to use 20x20mm black anodized aluminium profile from one of the manufacturers listed below:
+
+### Metric version
+|Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
+| ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
+|Misumi       |HSSTB5-2020-600-TPW  | 20x20mm aluminium profile x 600mm, 15mm M5 holes | 2        | $10.38       |
+|Misumi       |HFCB5-2020-B         | Bolt retained black plastic end caps             | 2        | $3.00        |
+|Misumi       |HFAFSTA5             | Slider threaded, 35mm long (accepts M3)          | 2        | $10.13       |
+|Misumi       |NTLF5                | Three lobed knob with M5 tapped hole             | 4        | $2.35        |
+
+
+|Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
+| ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
+|8020.net     |[20-2020-Black-FB](https://8020.net/shop/20-2020-black-fb.html#)     | 20x20mm black aluminium profile x 600mm, 15mm M5 holes | 2        | $15.77       |
+|McMaster     |[5537T14](https://www.mcmaster.com/#5537t14/=1dcrzkj)         | Snap on black plastic end caps             | 2        | $0.98        |
+|McMaster     |           | Slider threaded, 35mm long (accepts M3)          | 2        |              |
+|McMaster     |                | Three lobed knob with M5 tapped hole             | 4        | $2.35        |
+
+### Imperial version
+|Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
+| ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
+|8020.net     |[1010-S-Black-FB](https://8020.net/shop/1010-s-black-fb.html#) | 1x1" black aluminium profile x 24", 1/4"-20 holes | 2        | $17.37    |
+|8020.net     |[2015-Plain](https://8020.net/shop/2015-plain.html) | Bolt retained black plastic end caps             | 2        | $1.20    |
+|8020.net     |[6491](https://8020.net/shop/6491.html#product_tabs_additional_tabbed) | Linear bearing pad | 4    | $1.90    |
+
