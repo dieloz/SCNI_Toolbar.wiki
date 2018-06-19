@@ -20,7 +20,7 @@ We removed the polarizing filters from pairs of LG AG-F310 passive 3D glasses th
 
 ## Construction
 
-The main part of the goggles is 3D printed. We initially used the SCNI's Form2 from FormLabs, using the black V2 resin. The geometry of the part is robust enough for this material to work, although it is relatively brittle and will not tolerate being dropped or bumped very well. For future, head-mounted iterations we will therefore explore the use of 3D printed carbon-PEEK, for added strength and potentially reduced weight.
+The main parts of the goggles are 3D printed, and can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968633). We initially used the SCNI's Form2 from FormLabs, using the black V2 resin. The geometry of the part is robust enough for this material to work, although it is relatively brittle and will not tolerate being dropped or bumped very well. For future, head-mounted iterations we will therefore explore the use of 3D printed carbon-PEEK, for added strength and potentially reduced weight.
 
 ## Towards a head-mounted design
 The current design weighs a total of XXXg (including cameras, excluding clamp and arm), making it too heavy for sustained use as a head-mounted device. Since the hot mirror and cameras contribute the majority of this weight, the ideal solution will be to use much smaller cameras that image the eye directly, eliminating the need for a mirror. This design is popular amongst commercial human head-mounted eye-tracking devices (e.g. ), but typically delivers lower frame rates (~60Hz vs 500Hz for EyeLink II) and requires customization for use in non-human subjects. 
