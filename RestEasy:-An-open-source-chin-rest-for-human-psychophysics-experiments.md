@@ -24,18 +24,23 @@ The design of the custom components was generated in the open-source CAD package
 Custom manufactured plastic parts will be the most expensive components, depending on the availability of local prototyping facilities. These parts will be in contact with the participant’s chin and forehead, so they need to be strong and comfortable against the skin. Here are some options for achieving this in ascending order of cost:
 
 **1)	3D printing**
-The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers. If you do not have access to a suitable 3D printer, you can order 3D prints online from some of the following prototyping services:
-- [Stratasys](https://www.stratasysdirect.com/) ABS
-- [Impossible Objects](http://impossible-objects.com/technology/) carbon-PEEK
+The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers. If you do not have access to a suitable 3D printer, you can order 3D prints online from prototyping services such as those listed above.
 
 **2)	Cast Urethane molding**
 Cast urethane has material properties similar to hard-tooled production plastics, but is quicker and cheaper than injection molding, making it ideal for low-volume production. High temperature ABS is a good option here for maximum tensile strength and a smooth black finish. The molded components of the commercially available HeadSpot are cast from GT-80R polyurethane, which is also an option.
-- www.fusionpm.com: $100 (info@fusionpm.com)
-- www.quickparts.com
-- www.protolabs.com
 
 **3)	Injection molding**
 This process involves the production of aluminium or steel molds for each of the parts, and then injecting plastic into them. As a result, it is a more expensive and time consuming option, but it allows for the use of a wider range of resins. It is only recommended for large batch production. 
+
+| Method     | Company            | Material      | Cost      |
+| ---------- | ------------------ | ------------- | --------- |
+| 3D-print   | [Stratasys](https://www.stratasysdirect.com/)          | ABS           |           |
+| 3D-print   | [Impossible Objects](http://impossible-objects.com/technology/) | Carbon-PEEK   |           |
+| 3D-print   |    |   |    |
+| Cast mold | [FusionPM](www.fusionpm.us) | polyurethane     |      |
+| Cast mold | [QuickParts](www.quickparts.com) | polyurethane     |      |
+| Cast mold | [Protolabs](www.protolabs.com) | polyurethane     |      |
+| Injection-molding | []()     | | |
 
 ### Commercially available parts
 
