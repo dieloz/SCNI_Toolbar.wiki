@@ -59,4 +59,7 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |8020.net     |[1010-S-Black-FB](https://8020.net/shop/1010-s-black-fb.html#) | 1x1" black aluminium profile x 24", 1/4"-20 holes | 2        | $17.37    |
 |8020.net     |[2015-Plain](https://8020.net/shop/2015-plain.html) | Bolt retained black plastic end caps             | 2        | $1.20    |
 |8020.net     |[6491](https://8020.net/shop/6491.html#product_tabs_additional_tabbed) | Linear bearing pad | 4    | $1.90    |
+|McMaster     |[93005A551](https://www.mcmaster.com/#93005a551/=1dcsdyt) | 1/4"-20 threaded 1" thumb screws    | 4     | $4.80    |
+|McMaster  | [91255A545](https://www.mcmaster.com/#91255a545/=1dcsfsg)    | 1/4"-20 button head hex screws, 2" long  | 2    | $8.37 (10) |
+
 
