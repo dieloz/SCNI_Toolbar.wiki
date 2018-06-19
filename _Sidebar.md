@@ -26,11 +26,12 @@ alt="Reward" width="30" height="30"/>   [Reward settings](https://github.com/Mon
 
 ### Experiment templates
 
-SCNI_block<br>
-SCNI_fix<br>
-SCNI_images<br>
-SCNI_movie<br>
-SCNI_movieclips<br>
+SCNI_Calibration<br>
+SCNI_FixTraining<br>
+SCNI_ShowImages<br>
+SCNI_PlayMovie<br>
+SCNI_BlockDesign<br>
+
 
 ***
 
