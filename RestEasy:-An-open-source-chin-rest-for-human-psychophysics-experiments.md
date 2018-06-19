@@ -67,5 +67,5 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |McMaster     |[93005A551](https://www.mcmaster.com/#93005a551/=1dcsdyt) | 1/4"-20 threaded 1" thumb screws    | 4     | $4.80    |
 |McMaster  | [91255A545](https://www.mcmaster.com/#91255a545/=1dcsfsg)    | 1/4"-20 button head hex screws, 2" long (10 pack)  | 1    | $8.37  |
 |McMaster  | [90770A029](https://www.mcmaster.com/#90770a029/=1dctm7i)    | Alloy 20 Stainless Steel Washer 1/4" (5 pack)     | 1     | $5.56     |
-|      |      |          | <b>TOTAL =</b> | <b>$77.87</b>   |
-
+|McMaster    | [6111K148](https://www.mcmaster.com/#6111k148/=1dcuz92) | Swivel feet, 1/4"-20 thread, 2.5" long | 2   | $5.92  |
+|      |      |          | <b>TOTAL =</b> | <b>$89.71</b>   |
