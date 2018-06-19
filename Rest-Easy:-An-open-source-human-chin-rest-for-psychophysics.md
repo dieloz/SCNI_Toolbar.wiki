@@ -19,7 +19,7 @@ The design of the custom components was generated in the open-source CAD package
 Custom manufactured plastic parts will be the most expensive components, depending on the availability of local prototyping facilities. These parts will be in contact with the participant’s chin and forehead, so they need to be strong and comfortable against the skin. Here are some options for achieving this in ascending order of cost:
 
 **1)	3D printing**
-The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers.
+The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers. If you do not have access to a suitable 3D printer, you can order 3D prints online from some of the following prototyping services:
 - [Stratasys](https://www.stratasysdirect.com/) ABS
 - [Impossible Objects](http://impossible-objects.com/technology/) carbon-PEEK
 
