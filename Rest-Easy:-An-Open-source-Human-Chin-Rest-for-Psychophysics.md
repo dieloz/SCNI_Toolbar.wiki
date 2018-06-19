@@ -3,7 +3,10 @@ In visual psychophysics experiments it is often critical for observers to mainta
 Fortunately, it is relatively easy to produce a chin rest of comparable strength and functionality at a fraction of the cost, without compromising aesthetics and with only minimal user assembly required. The open-source _RestEasy_ design is intended for those who lack either the funds, time, or access to a machine shop to design and produce their own chin rest. All component parts can be ordered online (see below) and fall into two categories: 
 
 **1) Commercially available components**
-These include machined, extruded, black-anodized aluminium profile, fittings, machine screws, plastic knobs, nuts and washers. These are available from many vendors worldwide, but for users based in the US they can be obtained from Misumi and Bosch Rexroth.
+These include machined, extruded, black-anodized aluminium profile, fittings, machine screws, plastic knobs, nuts and washers. These are available from many vendors worldwide, but for users based in the US they can be obtained from:
+- [Misumi](https://us.misumi-ec.com/)
+- [8020](https://www.8020.net/)
+- [McMaster-Carr](https://www.mcmaster.com/)
 
 **2) Custom designed plastic components**
 The design of teh custom components was generated in the open-source CAD package [FreeCAD](https://www.freecadweb.org/), and the original file is provided to allow users to make alterations to fit their specific needs. Additionally, .STL (stereolithography) files ready for immediate 3D-printing are provided, which can be sent to either your institution's machine shop or your nearest prototype manufacturer/ 3D-printing service (see links below) for production.
