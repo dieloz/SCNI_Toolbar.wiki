@@ -44,8 +44,8 @@ This process involves the production of aluminium or steel molds for each of the
 
 ### Commercially available parts
 
-**1.	Aluminium profile**
-Extruded aluminium profile is easily available, it’s strong, light weight, easy to attach things to and is available in matt black. For the purpose of the RestEasy, it is recommended to use 20x20mm black anodized aluminium profile from one of the manufacturers listed below:
+**1.	Aluminium profile.**
+Extruded aluminium profile is easily available, it’s strong, light weight, easy to attach things to (e.g. eye tracking cameras, 3D-glasses, etc.) and is available in anodized matt black, which reduces reflections. For the purpose of the RestEasy, it is recommended to use either 1x1" or 20x20mm profile from one of the manufacturers listed below:
 
 ### Metric version
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
