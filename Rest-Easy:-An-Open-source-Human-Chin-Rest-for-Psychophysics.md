@@ -11,10 +11,10 @@ The design of teh custom components was generated in the open-source CAD package
 
 ## Materials
 
-**1) Custom produced plastic parts**
+###1) Custom produced plastic parts
 Custom manufactured plastic parts will be the most expensive components, depending on the availability of local prototyping facilities. These parts will be in contact with the participant’s chin and forehead, so they need to be strong and comfortable against the skin. Here are some options for achieving this in descending order of cost:
 
-zz**1)	Injection molding**
+**1)	Injection molding**
 This process involves the production of aluminium or steel molds for each of the parts, and then injecting plastic into them. As a result, it is a more expensive and time consuming option, but it allows for the use of a wider range of resins. It is only recommended for large batch production. 
 
 **2)	CNC machining**
@@ -32,7 +32,7 @@ The most straightforward and cheapest solution is to print the CAD files directl
 - [Impossible Objects](http://impossible-objects.com/technology/) carbon-PEEK
 
 
-**2) Commercially available parts**
+###2) Commercially available parts
 
 **1.	Aluminium profile**
 Extruded aluminium profile is easily available, it’s strong, light weight, easy to attach things to and is available in matt black. For the purpose of the RestEasy, it is recommended to use 20x20mm black anodized aluminium profile from [Misumi](http://www.misumiusa.com/CategoryImages/AluminumExtrusions/Extrusion-Browser.html):
