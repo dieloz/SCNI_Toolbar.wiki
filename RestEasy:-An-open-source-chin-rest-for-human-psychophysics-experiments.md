@@ -21,7 +21,7 @@ The design of the custom components was generated in the open-source CAD package
 ## Materials
 
 ### Custom produced plastic parts
-Custom manufactured plastic parts will be the most expensive components, depending on the availability of local prototyping facilities. These parts will be in contact with the participant’s chin and forehead, so they need to be strong and comfortable against the skin. Here are some options for achieving this in ascending order of cost:
+There are five custom-designed parts to the RestEasy, that need to be custom manufactured in plastic. The parts can be downloaded from Thingiverse in one of two versions depending on whether you prefer to use [metric](https://www.thingiverse.com/thing:2968729) or [imperial](https://www.thingiverse.com/thing:2968729) standard fittings. These plastic parts will be the most expensive components, depending on the availability of local prototyping facilities. Since they will be in contact with participants' chin and forehead, they need to be strong and comfortable against the skin. Here are some options for achieving this in ascending order of cost (and summarized in the table below):
 
 **1)	3D printing**
 The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers. If you do not have access to a suitable 3D printer, you can order 3D prints online from prototyping services such as those listed above.
