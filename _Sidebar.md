@@ -7,7 +7,7 @@
 ***
 
 ### Settings
-<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Display.png" alt="Display" width="30" height="30"/>   [Display settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Display-Settings) <br>
+<img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Display.png" alt="Display" width="30" height="30"/>   [Display settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Display-Settings)<br>
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Photodiode.png" alt="Photodiode" width="30" height="30"/>   [Photodiode settings](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Photodiode-Settings)<br>
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Eye.png" alt="EyeLink" width="30" height="30"/>   [Eye tracking settings]
 (https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Eyelink-Settings)<br>
