@@ -1,0 +1,14 @@
+### Electrode development
+The microwire 'brush' array electrodes that are now commonly used in the SCNI were initially developed in collaboration with Igor Bondar and first reported by [Bondar et al., 2009](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008222). The concept is to take a bundle of insulated microwires and insert them into the brain through a guide tube. As the electrode tip is lowered, the indovidual wires splay out in the tissue, allowing for stable isolation of extracellular spiking activity for a local population of neurons over long time periods. Each microwire consists of a nickel-chromium-aluminum core of 12.5 µm diameter, insulated with polyimide by the manufacturer (‘IsaOhm’, Isabellenhuete, Germany). These electrodes are currently commercially available from [MicroProbes, MD](https://microprobes.com/products/multichannel-arrays/mba).
+
+While this basic electrode design continues to be used in the SCNI, we are continuing to develop the implant hardware that houses the electrode, mircrodrive, and connectors. A chronically implantable microdrive designed by David Ide and David McMahon at the NIH was first published by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014) and is currently available commercially from [Hybex](http://hybex.com/portfolio/chronic-microdrive/). 
+
+### Microdrive cap with embedded connectors
+This cap is intended to protect the original cylindrical version of a chronically implanted microdrive, as described by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014), and currently sold by [Hybex](http://hybex.com/portfolio/chronic-microdrive/)). It additionally houses four 32-channel (36-pin) Omnetics connectors, allowing for up to 128-channel electrodes. It is intended for use with microwire brush arrays, as described by McMahon et al (2014) and currently sold by [MicroProbes](https://microprobes.com/products/multichannel-arrays/mba).
+
+The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968645). We have had excellent results printing this design in carbon-PEEK ([Impossible Objects](http://impossible-objects.com/products-services/)) and Ultem 1010 ([Stratasys](http://www.stratasys.com/materials/search/ultem1010))
+
+### Chamber base with detachable connector casing
+
+
+### Multi-nanodrive
