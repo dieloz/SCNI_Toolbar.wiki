@@ -1,0 +1,1 @@
+The Reward Settings window enables users to easily load, edit, and save variables that determine the reward schedule. These variables are saved to the Params.Reward structure. 
