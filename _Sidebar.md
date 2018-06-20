@@ -49,4 +49,4 @@ alt="Reward" width="30" height="30"/>   [Reward settings](https://github.com/Mon
 * [Head-FREE Eye-tracking Goggles](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Head-mounted-eye-tracking-with-3D-lenses)
 * [Microwire Electrode Parts](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/MicrowireElectrodes)
 * [VR hemispheric dome](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Virtual-Reality-Hemispheric-Dome)
-* [RestEasy: human chin rest](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Rest-Easy:-An-Open-source-Human-Chin-Rest-for-Psychophysics)
+* [RestEasy: human chin rest](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/RestEasy:-An-open-source-chin-rest-for-human-psychophysics-experiments)
