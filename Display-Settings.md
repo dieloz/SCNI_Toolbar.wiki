@@ -1,4 +1,4 @@
-The Display Settings window enables users to easily load, edit, and save parameters related to the visual display hardware, software and physical geometry of the experimental viewing environment. The upper panel automatically detects settings of the local machine, and whether PsychToolbox extensions are currently available on the Matlab/ Octave path.
+The Display Settings window enables users to easily load, edit, and save parameters related to the visual display hardware, software and physical geometry of the experimental viewing environment. These variables are stored in the `Params.Display` structure. The upper panel automatically detects settings of the local machine, and whether PsychToolbox extensions are currently available on the Matlab/ Octave path.
 
 <img src="https://user-images.githubusercontent.com/7523776/30294428-0a24a212-970b-11e7-9aa5-9b094048539f.png"  alt="SCNI_DisplaySettings" width="500" height="1000"/>
 
