@@ -75,4 +75,5 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |McMaster    | [6111K148](https://www.mcmaster.com/#6111k148/=1dcuz92) | Swivel feet, 1/4"-20 thread, 2.5" long | 2   | $5.92  |
 |McMaster    |[2454K21](https://www.mcmaster.com/#2454k21/=1dcv1i0) | Plastic 4-arm knob 1/4"-20 thread   | 2     | $2.00    |
 |McMaster    | [47065T711](https://www.mcmaster.com/#47065t711/=1dczgbc) | Mounting foot for single rail | 2  | $11.85 |
+|McMaster  | [23015T66](https://www.mcmaster.com/#23015t66/=1dd08af) | Leveling feet for use as clamp (4 pack) | 1   | $5.66  |
 |      |      |          | <b>TOTAL =</b> | <b>$93.71</b>   |
