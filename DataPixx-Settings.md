@@ -1,4 +1,4 @@
-The Datapixx Settings window enables users to easily load, edit, and save channel mappings for the [DataPixx2](http://vpixx.com/products/tools-for-vision-sciences/display-drivers/datapixx2/) from VPixx. The upper panel automatically detects whether the Datapixx toolbox is installed on the local machine, and whether a DataPixx box is currently connected. 
+The Datapixx Settings window enables users to easily load, edit, and save channel mappings for the [DataPixx2](http://vpixx.com/products/tools-for-vision-sciences/display-drivers/datapixx2/) from VPixx. These variables are saved to the `Params.DPx` structure. The upper panel automatically detects whether the Datapixx toolbox is installed on the local machine, and whether a DataPixx box is currently connected. 
 
 <img src="https://user-images.githubusercontent.com/7523776/41602762-8bd39856-73a9-11e8-86fc-5eb94423dd4e.png" alt="SCNI_DatapixxSettings GUI" width="600" height="900"/><caption>Figure 1. SCNI_DataPixxSettings GUI window</caption>
 
