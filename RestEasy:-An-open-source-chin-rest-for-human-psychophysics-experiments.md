@@ -73,7 +73,6 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |McMaster  | [91255A545](https://www.mcmaster.com/#91255a545/=1dcsfsg)    | 1/4"-20 button head hex screws, 2" long (10 pack)  | 1    | $8.37  |
 |McMaster  | [90770A029](https://www.mcmaster.com/#90770a029/=1dctm7i)    | Alloy 20 Stainless Steel Washer 1/4" (5 pack)     | 1     | $5.56     |
 |McMaster    |[57715K44](https://www.mcmaster.com/#57715k44/=1ddrpgh) | Plastic 3-arm knob 1/4"-20 thread, 3/4" long   | 4     | $1.05    |
-|McMaster    | [47065T711](https://www.mcmaster.com/#47065t711/=1dczgbc) | Mounting foot for single rail | 2  | $11.85 |
 |McMaster  | [23015T66](https://www.mcmaster.com/#23015t66/=1dd08af) | Leveling feet for use as clamp (4 pack) | 1   | $5.66  |
 |      |      |          | <b>TOTAL =</b> | <b>$93.71</b>   |
 
