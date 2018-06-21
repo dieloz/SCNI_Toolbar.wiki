@@ -74,9 +74,10 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |McMaster  | [90770A029](https://www.mcmaster.com/#90770a029/=1dctm7i)    | Alloy 20 Stainless Steel Washer 1/4" (5 pack)     | 1     | $5.56     |
 |McMaster    |[57715K44](https://www.mcmaster.com/#57715k44/=1ddrpgh) | Plastic 3-arm knob 1/4"-20 thread, 3/4" long   | 4     | $1.05    |
 |McMaster    |[59625K76](https://www.mcmaster.com/#59625k76/=1dds4co) | Plastic 5-arm knob 3/8"-16 thread | 2    | $1.49  |
+|McMaster    |[95505A603](https://www.mcmaster.com/#95505a603/=1dds9g1) | Steel hex nuts, 3/8"-16 thread (100 pack) | 1  | $5.76 |
 |McMaster    |[90101A243](https://www.mcmaster.com/#90101a243/=1dds6md) | Thin lock nuts, 3/8"-16 thread, pack of 25 | 1  | $6.23 | 
 |McMaster  | [23015T66](https://www.mcmaster.com/#23015t66/=1dd08af) | Leveling feet 3/8"-16 thread, 3" long (4 pack) | 1   | $5.66  |
-|      |      |          | <b>TOTAL =</b> | <b>$78.58</b>   |
+|      |      |          | <b>TOTAL =</b> | <b>$84.34</b>   |
 
 ### Optional Extras
 
