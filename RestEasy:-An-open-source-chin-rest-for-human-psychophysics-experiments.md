@@ -70,11 +70,14 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |8020.net     |[2015-Plain](https://8020.net/shop/2015-plain.html) | Bolt retained black plastic end caps             | 2        | $1.20    |
 |8020.net     |[6491](https://8020.net/shop/6491.html#product_tabs_additional_tabbed) | Linear bearing pad | 4    | $1.90    |
 |8020.net     |[3382](https://8020.net/shop/3382.html)  | 1/4"-20 slide in T-nut  | 4    | $0.21  |
-|McMaster     |[93005A551](https://www.mcmaster.com/#93005a551/=1dcsdyt) | 1/4"-20 threaded 1" thumb screws    | 4     | $4.80    |
 |McMaster  | [91255A545](https://www.mcmaster.com/#91255a545/=1dcsfsg)    | 1/4"-20 button head hex screws, 2" long (10 pack)  | 1    | $8.37  |
 |McMaster  | [90770A029](https://www.mcmaster.com/#90770a029/=1dctm7i)    | Alloy 20 Stainless Steel Washer 1/4" (5 pack)     | 1     | $5.56     |
-|McMaster    | [6111K148](https://www.mcmaster.com/#6111k148/=1dcuz92) | Swivel feet, 1/4"-20 thread, 2.5" long | 2   | $5.92  |
 |McMaster    |[57715K44](https://www.mcmaster.com/#57715k44/=1ddrpgh) | Plastic 3-arm knob 1/4"-20 thread, 3/4" long   | 4     | $1.05    |
 |McMaster    | [47065T711](https://www.mcmaster.com/#47065t711/=1dczgbc) | Mounting foot for single rail | 2  | $11.85 |
 |McMaster  | [23015T66](https://www.mcmaster.com/#23015t66/=1dd08af) | Leveling feet for use as clamp (4 pack) | 1   | $5.66  |
 |      |      |          | <b>TOTAL =</b> | <b>$93.71</b>   |
+
+Optional Extras
+|Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
+| ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
+|McMaster     |[93762A100](https://www.mcmaster.com/#93762a100/=1ddrxz7) | 1/4" Black-Oxide Steel Sleeve Washer | 4  | $6.35  |
