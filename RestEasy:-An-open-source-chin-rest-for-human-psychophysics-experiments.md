@@ -76,7 +76,7 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |McMaster    |[59625K76](https://www.mcmaster.com/#59625k76/=1dds4co) | Plastic 5-arm knob 3/8"-16 thread | 2    | $1.49  |
 |McMaster    |[90101A243](https://www.mcmaster.com/#90101a243/=1dds6md) | Thin lock nuts, 3/8"-16 thread, pack of 25 | 1  | $6.23 | 
 |McMaster  | [23015T66](https://www.mcmaster.com/#23015t66/=1dd08af) | Leveling feet 3/8"-16 thread, 3" long (4 pack) | 1   | $5.66  |
-|      |      |          | <b>TOTAL =</b> | <b>$93.71</b>   |
+|      |      |          | <b>TOTAL =</b> | <b>$78.58</b>   |
 
 ### Optional Extras
 
