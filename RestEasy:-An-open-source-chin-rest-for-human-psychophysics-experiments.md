@@ -77,7 +77,8 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |McMaster  | [23015T66](https://www.mcmaster.com/#23015t66/=1dd08af) | Leveling feet for use as clamp (4 pack) | 1   | $5.66  |
 |      |      |          | <b>TOTAL =</b> | <b>$93.71</b>   |
 
-Optional Extras
+### Optional Extras
+
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
 | ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
 |McMaster     |[93762A100](https://www.mcmaster.com/#93762a100/=1ddrxz7) | 1/4" Black-Oxide Steel Sleeve Washer | 4  | $6.35  |
