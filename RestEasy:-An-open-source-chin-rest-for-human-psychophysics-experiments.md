@@ -66,7 +66,7 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 ### Imperial version
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
 | ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
-|8020.net     |[1010-S-Black-FB](https://8020.net/shop/1010-s-black-fb.html#) | 1x1" black aluminium profile x 24", 1/4"-20 holes | 2        | $17.37    |
+|8020.net     |[1010-S-Black-FB](https://8020.net/shop/1010-s-black-fb.html#) | 1x1" black aluminium profile x 24", 1/4"-20 holes | 2        | $13.47    |
 |8020.net     |[2015-Plain](https://8020.net/shop/2015-plain.html) | Bolt retained black plastic end caps             | 2        | $1.20    |
 |8020.net     |[6491](https://8020.net/shop/6491.html#product_tabs_additional_tabbed) | Linear bearing pad | 4    | $1.90    |
 |8020.net     |[3382](https://8020.net/shop/3382.html)  | 1/4"-20 slide in T-nut  | 4    | $0.21  |
