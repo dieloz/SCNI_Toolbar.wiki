@@ -77,7 +77,7 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |McMaster    |[95505A603](https://www.mcmaster.com/#95505a603/=1dds9g1) | Steel hex nuts, 3/8"-16 thread (100 pack) | 1  | $5.76 |
 |McMaster    |[90101A243](https://www.mcmaster.com/#90101a243/=1dds6md) | Thin lock nuts, 3/8"-16 thread, pack of 25 | 1  | $6.23 | 
 |McMaster  | [23015T66](https://www.mcmaster.com/#23015t66/=1dd08af) | Leveling feet 3/8"-16 thread, 3" long (4 pack) | 1   | $5.66  |
-|      |      |          | <b>TOTAL =</b> | <b>$84.34</b>   |
+|      |      |          | <b>TOTAL =</b> | <b>$76.54</b>   |
 
 ### Optional Extras
 
