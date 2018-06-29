@@ -11,7 +11,17 @@ While this basic electrode design continues to be used in the SCNI, we are conti
 </br><b>Figure 2.</b> Coronal MR image and mciro-CT showing an implanted chronic microwire multielectrode and an illustration of the 'brush' tip (MR image courtesy of McMahon et al., 2014). 
 </dl>
 
-### Microdrive cap with embedded connectors
+### Microwire brush tip development notes
+In order to improve our cell yield per implant, the SCNI moved from 64-channel bundles to 128-channel bundles several years ago. However, in our experience so far, 128-channel bundles do not produce comparable yield to 64-channel bundles, possibly due to the physical properties of the bundle. We have currently reverted to using 64-channel bundles for future implants, and aim to increase the further miniaturize the microdrive design in order to obtain 128-channels per implant using a pair of 64-channel bundles.
+
+During our tests to discern why the 128-channel bundles might not be working as well as we had hoped, Dr Kenji Koyano performed a series of tests, producing microwire bundles with a variety of tip designs, and inserting them into jello as a simulated brain tissue medium. His observations of how the individual microwires deflect upon entering the jello are show below (Figure 3). The results suggest that a non-flat tip shape and active pre-splaying of the wires prior to insertion in the guide tube both improve splaying of the wires in tissue. 
+
+
+
+
+---
+
+## Microdrive cap with embedded connectors
 This cap is intended to protect the original cylindrical version of a chronically implanted microdrive, as described by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014), and currently sold by [Hybex](http://hybex.com/portfolio/chronic-microdrive/)). It additionally houses four 32-channel (36-pin) Omnetics connectors, allowing for up to 128-channel electrodes. It is intended for use with microwire brush arrays, as described by McMahon et al (2014) and currently sold by [MicroProbes](https://microprobes.com/products/multichannel-arrays/mba).
 
 
