@@ -1,7 +1,7 @@
 ### Electrode development
 The microwire 'brush' array electrodes that are now commonly used in the SCNI were initially developed in collaboration with Igor Bondar and first reported by [Bondar et al., 2009](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008222). The concept is to take a bundle of insulated microwires and insert them into the brain through a guide tube. As the electrode tip is lowered, the indovidual wires splay out in the tissue, allowing for stable isolation of extracellular spiking activity for a local population of neurons over long time periods. Each microwire consists of a nickel-chromium-aluminum core of 12.5 µm diameter, insulated with polyimide by the manufacturer (‘IsaOhm’, Isabellenhuete, Germany). These electrodes are currently commercially available from [MicroProbes, MD](https://microprobes.com/products/multichannel-arrays/mba).
 
-<dl><img src="https://microprobes.com/images/products/mc/mba/mba-main-header.png"> 
+<dl><img src="https://microprobes.com/images/products/mc/mba/mba-main-header.png" width=600> 
 </br><b>Figure 1.</b> Chronic "microwire brush array" manufactured by MicroProbes, MD. 
 </dl>
 
