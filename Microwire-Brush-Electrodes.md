@@ -8,7 +8,7 @@ The microwire 'brush' array electrodes that are now commonly used in the SCNI we
 While this basic electrode design continues to be used in the SCNI, we are continuing to develop the implant hardware that houses the electrode, mircrodrive, and connectors. A chronically implantable microdrive designed by David Ide and David McMahon at the NIH was first published by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014) and is currently available commercially from [Hybex](http://hybex.com/portfolio/chronic-microdrive/). 
 
 <dl><img src="https://user-images.githubusercontent.com/7523776/41604948-608d24a0-73ae-11e8-80d9-72db5f19a0d5.png" width=700> 
-</br><b>Figure 2.</b> Coronal MR image and mciro-CT showing an implanted chronic microwire multielectrode and an illustration of the 'brush' tip (MR image courtesy of McMahon et al., 2014). 
+</br><b>Figure 2.</b> Coronal MR image and micro-CT showing an implanted chronic microwire multielectrode and an illustration of the 'brush' tip (MR image courtesy of McMahon et al., 2014). 
 </dl>
 
 ### Microwire brush tip development notes
@@ -16,7 +16,9 @@ In order to improve our cell yield per implant, the SCNI moved from 64-channel b
 
 During our tests to discern why the 128-channel bundles might not be working as well as we had hoped, Dr Kenji Koyano performed a series of tests, producing microwire bundles with a variety of tip designs, and inserting them into jello as a simulated brain tissue medium. His observations of how the individual microwires deflect upon entering the jello are show below (Figure 3). The results suggest that a non-flat tip shape and active pre-splaying of the wires prior to insertion in the guide tube both improve splaying of the wires in tissue. 
 
-
+<dl><img src="https://user-images.githubusercontent.com/7523776/42116058-abdcaeea-7bc3-11e8-901c-2a8a1ef0c610.png" width=700> 
+</br><b>Figure 3.</b>Simulations of microwire brush tip trajectories in tissue. Colums show differet brush tip preparations. Top row shows the state of the array tip prior to insertion in the guide tube. The second and third rows show the gradual deflection of individual microwires with distance emerged from the guide tube tip. (Figure courtesy of Dr. Kenji Koyano). 
+</dl>
 
 
 ---
