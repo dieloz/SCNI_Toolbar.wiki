@@ -28,9 +28,12 @@ This cap is intended to protect the original cylindrical version of a chronicall
 
 
 
-The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968645). We have had good results printing prototypes of this design on the SCNI's FormLabs Form2 printer. For stronger materials that can be autoclaved prior to implantation, we've outsourced printing of the parts in carbon-PEEK ([Impossible Objects](http://impossible-objects.com/products-services/)) and Ultem 1010 ([Stratasys](http://www.stratasys.com/materials/search/ultem1010)).
+The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968645). We have had good results printing prototypes of this design on the SCNI's FormLabs Form2 printer. For stronger materials that can be autoclaved prior to implantation, we've outsourced printing of the parts in carbon-PEEK ([Impossible Objects](http://impossible-objects.com/products-services/)) and Ultem 1010 ([Stratasys](http://www.stratasys.com/materials/search/ultem1010)). It should be noted that, despite earlier reports to the contraty (e.g. [Mulliken et al.,(2015)](https://www.sciencedirect.com/science/article/pii/S0165027014004324)), carbon-PEEK is now considered unsuitable for MR-compatibility due to it's conductivity.
 
 ### Chamber base with detachable connector casing
 This design extends the footprint of the original cylindrical chamber, but in doing so provides sufficient space to place a detachable connector block, which holds up to four 32 channel Omnetics connectors (for 2x 64 channel bundles, or 1x 128 channel bundle). The spacing between the Omnetics connectors has been selected to accommodate connection of a pair of [Intan RHD2164 64-channel headstages](http://intantech.com/RHD2164_amp_board.html).
 
 ### Multi-nanodrive
+The concept for the nanodrive -an even smaller drive system than the original microdrive described in McMahon et al. (2014)- came from David Ide in the NIH Section on Instrumentation. The need for targeting multiple sites in close proximity to each other in the same hemisphere lead to the expansion of that design into the multi-nanodrive. 
+
+### References
