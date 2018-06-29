@@ -7,7 +7,7 @@ The microwire 'brush' array electrodes that are now commonly used in the SCNI we
 
 While this basic electrode design continues to be used in the SCNI, we are continuing to develop the implant hardware that houses the electrode, mircrodrive, and connectors. A chronically implantable microdrive designed by David Ide and David McMahon at the NIH was first published by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014) and is currently available commercially from [Hybex](http://hybex.com/portfolio/chronic-microdrive/). 
 
-<dl><img src="https://user-images.githubusercontent.com/7523776/41604948-608d24a0-73ae-11e8-80d9-72db5f19a0d5.png" height=240> 
+<dl><img src="https://user-images.githubusercontent.com/7523776/41604948-608d24a0-73ae-11e8-80d9-72db5f19a0d5.png" height=200> 
 </br><b>Figure 2.</b> Coronal MR image and mciro-CT showing an implanted chronic microwire multielectrode and an illustration of the 'brush' tip (MR image courtesy of McMahon et al., 2014). 
 </dl>
 
