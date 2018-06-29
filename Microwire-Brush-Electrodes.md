@@ -1,5 +1,5 @@
 ### Electrode development
-The microwire 'brush' array electrodes that are now commonly used in the SCNI were initially developed in collaboration with Igor Bondar and first reported by [Bondar et al., 2009](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008222). The concept is to take a bundle of insulated microwires and insert them into the brain through a guide tube. As the electrode tip is lowered, the indovidual wires splay out in the tissue, allowing for stable isolation of extracellular spiking activity for a local population of neurons over long time periods. Each microwire consists of a nickel-chromium-aluminum core of 12.5 µm diameter, insulated with polyimide by the manufacturer (‘IsaOhm’, Isabellenhuete, Germany). These electrodes are currently commercially available from [MicroProbes, MD](https://microprobes.com/products/multichannel-arrays/mba).
+The microwire 'brush' array electrodes that are now commonly used in the SCNI were initially developed in collaboration with Igor Bondar and first reported by [Bondar et al., 2009](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008222). The concept is to take a bundle of insulated microwires and insert them into the brain through a guide tube. As the electrode tip is lowered, the individual wires splay out in the tissue, allowing for stable isolation of extracellular spiking activity for a local population of neurons over long time periods. Each microwire consists of a nickel-chromium-aluminum core of 12.5 µm diameter, insulated with polyimide by the manufacturer (‘IsaOhm’, Isabellenhuete, Germany). These electrodes are currently commercially available from [MicroProbes, MD](https://microprobes.com/products/multichannel-arrays/mba) in lengths from 2.5 mm to 120 mm.
 
 <dl><img src="https://microprobes.com/images/products/mc/mba/mba-main-header.png" width=700> 
 </br><b>Figure 1.</b> Chronic "microwire brush array" manufactured by MicroProbes, MD. 
@@ -16,9 +16,9 @@ This cap is intended to protect the original cylindrical version of a chronicall
 
 
 
-The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968645). We have had excellent results printing this design in carbon-PEEK ([Impossible Objects](http://impossible-objects.com/products-services/)) and Ultem 1010 ([Stratasys](http://www.stratasys.com/materials/search/ultem1010))
+The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968645). We have had good results printing prototypes of this design on the SCNI's FormLabs Form2 printer. For stronger materials that can be autoclaved prior to implantation, we've outsourced printing of the parts in carbon-PEEK ([Impossible Objects](http://impossible-objects.com/products-services/)) and Ultem 1010 ([Stratasys](http://www.stratasys.com/materials/search/ultem1010)).
 
 ### Chamber base with detachable connector casing
-
+This design extends the footprint of the original cylindrical chamber, but in doing so provides sufficient space to place a detachable connector block, which holds up to four 32 channel Omnetics connectors (for 2x 64 channel bundles, or 1x 128 channel bundle). The spacing between the Omnetics connectors has been selected to accommodate connection of a pair of [Intan RHD2164 64-channel headstages](http://intantech.com/RHD2164_amp_board.html).
 
 ### Multi-nanodrive
