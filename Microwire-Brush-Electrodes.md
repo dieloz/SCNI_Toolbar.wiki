@@ -17,7 +17,7 @@ In order to improve our cell yield per implant, the SCNI moved from 64-channel b
 During our tests to discern why the 128-channel bundles might not be working as well as we had hoped, Dr Kenji Koyano performed a series of tests, producing microwire bundles with a variety of tip designs, and inserting them into jello as a simulated brain tissue medium. His observations of how the individual microwires deflect upon entering the jello are show below (Figure 3). The results suggest that a non-flat tip shape and active pre-splaying of the wires prior to insertion in the guide tube both improve splaying of the wires in tissue. 
 
 <dl><img src="https://user-images.githubusercontent.com/7523776/42116058-abdcaeea-7bc3-11e8-901c-2a8a1ef0c610.png" width=700> 
-</br><b>Figure 3.</b>Simulations of microwire brush tip trajectories in tissue. Colums show differet brush tip preparations. Top row shows the state of the array tip prior to insertion in the guide tube. The second and third rows show the gradual deflection of individual microwires with distance emerged from the guide tube tip. (Figure courtesy of Dr. Kenji Koyano). 
+</br><b>Figure 3.</b>Simulations of microwire brush tip trajectories in tissue. Columns show different brush tip preparations. Top row shows the state of the array tip prior to insertion in the guide tube. The second and third rows show the gradual deflection of individual microwires with distance emerged from the guide tube tip. (Figure courtesy of Dr. Kenji Koyano). 
 </dl>
 
 
@@ -34,6 +34,6 @@ The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.
 This design extends the footprint of the original cylindrical chamber, but in doing so provides sufficient space to place a detachable connector block, which holds up to four 32 channel Omnetics connectors (for 2x 64 channel bundles, or 1x 128 channel bundle). The spacing between the Omnetics connectors has been selected to accommodate connection of a pair of [Intan RHD2164 64-channel headstages](http://intantech.com/RHD2164_amp_board.html).
 
 ### Multi-nanodrive
-The concept for the nanodrive -an even smaller drive system than the original microdrive described in McMahon et al. (2014)- came from David Ide in the NIH Section on Instrumentation. The need for targeting multiple sites in close proximity to each other in the same hemisphere lead to the expansion of that design into the multi-nanodrive. 
+The concept for the nanodrive -an even smaller drive system than the original microdrive described in McMahon et al. (2014)- came from David Ide in the NIH Section on Instrumentation. The need for targeting multiple sites in close proximity to each other in the same hemisphere lead to the expansion of that design into the multi-nanodrive. The drive screws are nylon 4-40 thread with the head of your choice.
 
 ### References
