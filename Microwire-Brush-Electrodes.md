@@ -37,8 +37,8 @@ The spacing between the Omnetics connectors has been selected to accommodate con
 1) When placing your microwire brush array order with MicroProbes, specify that the epoxy on the back of the Omnetics connectors must not exceed the width of the connector itself in order to be able to space adjacent connectors correctly.
 2) Arrange to send MicroProbes the 3D-printed connector casing in advance, so that they can epoxy the Omnetics connectors directly into the casing with the correct spacing.
 
-<dl><img src="https://user-images.githubusercontent.com/7523776/42398508-17e92bc6-8138-11e8-8cd1-991649a02d16.gif" width=350>
-<img src="https://user-images.githubusercontent.com/7523776/42398119-92cd88e8-8136-11e8-818d-564873949bcb.png" width=350> 
+<dl><img src="https://user-images.githubusercontent.com/7523776/42398508-17e92bc6-8138-11e8-8cd1-991649a02d16.gif" width=320>
+<img src="https://user-images.githubusercontent.com/7523776/42398119-92cd88e8-8136-11e8-818d-564873949bcb.png" width=320> 
 </dl>
 
 The 3D printed parts should be sanded to ensure a smooth fit between surfaces in contact with each other. The small (1mm diameter) holes for the guide tube and ground wire may need to be drilled to ensure there is sufficient clearance (depending on the tolerances of the printing method). Additionally, six holes on the top surface of the chamber base should be tapped with a 4-40 closed-end tap (red circles on the above diagram), while the six holes in the sides of the cap should be tapped with a 4-40 through-hole tap. 
