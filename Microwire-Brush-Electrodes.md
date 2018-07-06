@@ -26,13 +26,36 @@ During our tests to discern why the 128-channel bundles might not be working as 
 ## Microdrive cap with embedded connectors
 This cap is intended to protect the original cylindrical version of a chronically implanted microdrive, as described by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014), and currently sold by [Hybex](http://hybex.com/portfolio/chronic-microdrive/)). It additionally houses four 32-channel (36-pin) Omnetics connectors, allowing for up to 128-channel electrodes. It is intended for use with microwire brush arrays, as described by McMahon et al (2014) and currently sold by [MicroProbes](https://microprobes.com/products/multichannel-arrays/mba).
 
-
-
 The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968645). We have had good results printing prototypes of this design on the SCNI's FormLabs Form2 printer. For stronger materials that can be autoclaved prior to implantation, we've outsourced printing of the parts in carbon-PEEK ([Impossible Objects](http://impossible-objects.com/products-services/)) and Ultem 1010 ([Stratasys](http://www.stratasys.com/materials/search/ultem1010)). It should be noted that, despite earlier reports to the contraty (e.g. [Mulliken et al.,(2015)](https://www.sciencedirect.com/science/article/pii/S0165027014004324)), carbon-PEEK is now considered unsuitable for MR-compatibility due to it's conductivity.
 
-### Chamber base with detachable connector casing
-This design extends the footprint of the original cylindrical chamber, but in doing so provides sufficient space to place a detachable connector block, which holds up to four 32 channel Omnetics connectors (for 2x 64 channel bundles, or 1x 128 channel bundle). The spacing between the Omnetics connectors has been selected to accommodate connection of a pair of [Intan RHD2164 64-channel headstages](http://intantech.com/RHD2164_amp_board.html).
+---
 
+## Chamber base with detachable connector casing
+This design extends the footprint of the original cylindrical chamber, but in doing so provides sufficient space to place a detachable connector block, which holds up to four 32 channel Omnetics connectors (for 2x 64 channel bundles, or 1x 128 channel bundle). Making the connector block detachable facilitates electrode replacements, while keeping the connector block independent of the microdrive cap makes replacement of broken caps easier.
+
+The spacing between the Omnetics connectors has been selected to accommodate connection of a pair of [Intan RHD2164 64-channel headstages](http://intantech.com/RHD2164_amp_board.html). There re two options for installing the Omnetics connectros in the casing: 
+1) When placing your microwire brush array order with MicroProbes, specify that the epoxy on the back of the Omnetics connectors must not exceed the width of the connector itself in order to be able to space adjacent connectors correctly.
+2) Arrange to send MicroProbes the 3D-printed connector casing in advance, so that they can epoxy the Omnetics connectors directly into the casing with the correct spacing.
+
+<dl><img src="https://user-images.githubusercontent.com/7523776/42398508-17e92bc6-8138-11e8-8cd1-991649a02d16.gif" width=350>
+<img src="https://user-images.githubusercontent.com/7523776/42398119-92cd88e8-8136-11e8-818d-564873949bcb.png" width=350> 
+</dl>
+
+The 3D printed parts should be sanded to ensure a smooth fit between surfaces in contact with each other. The small (1mm diameter) holes for the guide tube and ground wire may need to be drilled to ensure there is sufficient clearance (depending on the tolerances of the printing method). Additionally, six holes on the top surface of the chamber base should be tapped with a 4-40 closed-end tap (red circles on the above diagram), while the six holes in the sides of the cap should be tapped with a 4-40 through-hole tap. 
+
+The parts required for finishing and assembly of the connector casing are available from McMaster -Carr as follows:
+
+| Part Number   | Description     | Quantity      | Cost     |
+| ------------- | --------------- | ------------- | -------- |
+| [93939A714](https://www.mcmaster.com/#93939a714/=1dlkuka) | 4-40 thread, 1/4" nylon Narrow Fillister Head Slotted Screws  | 8 per chamber   | $5.99 for 100     |
+| [92942A718](https://www.mcmaster.com/#92942a718/=1dlkw48) | 4-40 thread, 5/16" Nylon Pan Head Slotted Screws | 2    | $6.04 for 100  |
+| [27175A112](https://www.mcmaster.com/#27175a112/=1dlkxcx) | 4-40 Through-Hole Threading Tap for plastic | 1 | $13.49 |
+| [27175A212](https://www.mcmaster.com/#27175a212/=1dlkxwl) | 4-40 Closed-End Hole Threading Tap for plastic | 1 | $13.49 |
+| [2546A23](https://www.mcmaster.com/#2546a23/=1dlkz1b) | Tap Wrench handle   | 1 | $17.88 |
+| [4692A73](https://www.mcmaster.com/#4692a73/=1dll0n6) | 240-grit sand paper | 1 | $10.77 for 15 |
+| [30565A211](https://www.mcmaster.com/#30565a211/=1dll3qr) | 1mm diameter drill bit | 1 | $1.79 |
+
+---
 ### Multi-nanodrive
 The concept for the nanodrive -an even smaller drive system than the original microdrive described in McMahon et al. (2014)- came from David Ide in the NIH Section on Instrumentation. The need for targeting multiple sites in close proximity to each other in the same hemisphere lead to the expansion of that design into the multi-nanodrive. The drive screws are nylon 4-40 thread with the head of your choice.
 
