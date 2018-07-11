@@ -42,9 +42,9 @@ The original design was CNC machined from Ultem rods by the Section on Instrumen
 
 
 ## Microdrive cap with embedded connectors (2017)
-This cap is intended to protect the original cylindrical version of a chronically implanted microdrive, as described by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014), and currently sold by [Hybex](http://hybex.com/portfolio/chronic-microdrive/)). It additionally houses four 32-channel (36-pin) Omnetics connectors, allowing for up to 128-channel electrodes. It is intended for use with microwire brush arrays, as described by McMahon et al (2014) and currently sold by [MicroProbes](https://microprobes.com/products/multichannel-arrays/mba), and any low-profile headstage that uses Omnetics 32-channel nano connectors (including [Intan RHD2164 64-channel boards](http://intantech.com/RHD2164_amp_board.html)).
+This cap is intended to protect the original cylindrical version of a chronically implanted microdrive, as described above. It additionally houses four 32-channel (36-pin) Omnetics connectors, allowing for up to 128-channel electrodes. It is intended for use with microwire brush arrays, as described by McMahon et al (2014) and currently sold by [MicroProbes](https://microprobes.com/products/multichannel-arrays/mba), and any low-profile headstage that uses Omnetics 32-channel nano connectors (including [Intan RHD2164 64-channel boards](http://intantech.com/RHD2164_amp_board.html)).
 
-<dl><img src="" width=700>
+<dl><img src="https://user-images.githubusercontent.com/7523776/42586897-1d56c85c-8507-11e8-85f6-88f95bd753a2.png" width=300>
 
 The additional screws used to assemble this cap are as follows:
 
