@@ -23,6 +23,23 @@ During our tests to discern why the 128-channel bundles might not be working as 
 
 ---
 
+## Ide-McMahon Microdrive (2014) 
+
+This original design for a chronically implantable microdrive was conceived by David Ide (SI) and David McMahon (SCNI), and was published in [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014). The drive itself consists of three Ultem disks, stacked on three ceramic rods, with a single central PEEK drive screw. Turning the screw (accessible from the top of the drive) advances or retracts the central drive disk, to which the electrode shaft is clamped. The drive mounts to a cylindrical (19mm diameter) Ultem chamber base via two nylon screws, and is protected by an Ultem cap, which attaches via four brass set screws. 
+
+<dl><img src="https://user-images.githubusercontent.com/7523776/42400195-a625ec16-813e-11e8-856b-a3141b8b0e41.jpeg" width=700>
+
+The original design was machined from Ultem by the Section on Instrumentation at NIH. Since the design was published, it is now also manufactured by Hybex [Hybex Innovations](http://hybex.com/portfolio/chronic-microdrive/)(Canada) with some modifications, and retails for $742.00 each. We provide .stl files for 3D-printing this version of the chamber [here](), and a list of additional parts needed below:
+
+| Supplier | Part # | Description  | Quantity | Cost  |
+| -------- | ------ | ------------ | -------- | ----- |
+| Misumi | [CSHLWH-PEEK-M4-16]() | M4, 15mm PEEK socket cap hex screw | 1    | $2.30  |
+| McMaster | [87065K42](https://www.mcmaster.com/#87065k42/=1do0pph) | 1/8" alumina ceramic rod, 12" | 1  | $20.94  | 
+| McMaster | [92482A264](https://www.mcmaster.com/#92482a264/=1do0t1r) | 0-80 thread, 5/32" brass round-head slotted screws | 4   | $8.57 per 25 |
+| McMaster | [92942A718](https://www.mcmaster.com/#92942a718/=1do0i6x) | 4-40 thread, 5/16" Nylon Pan Head Slotted Screws | 2    | $6.04 for 100  |
+
+
+
 ## Microdrive cap with embedded connectors
 This cap is intended to protect the original cylindrical version of a chronically implanted microdrive, as described by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014), and currently sold by [Hybex](http://hybex.com/portfolio/chronic-microdrive/)). It additionally houses four 32-channel (36-pin) Omnetics connectors, allowing for up to 128-channel electrodes. It is intended for use with microwire brush arrays, as described by McMahon et al (2014) and currently sold by [MicroProbes](https://microprobes.com/products/multichannel-arrays/mba).
 
@@ -56,7 +73,7 @@ The parts required for finishing and assembly of the connector casing are availa
 | Part Number   | Description     | Quantity      | Cost     |
 | ------------- | --------------- | ------------- | -------- |
 | [93939A714](https://www.mcmaster.com/#93939a714/=1dlkuka) | 4-40 thread, 1/4" nylon Narrow Fillister Head Slotted Screws  | 8 per chamber   | $5.99 for 100     |
-| [92942A718](https://www.mcmaster.com/#92942a718/=1dlkw48) | 4-40 thread, 5/16" Nylon Pan Head Slotted Screws | 2    | $6.04 for 100  |
+| [92942A718](https://www.mcmaster.com/#92942a718/=1do0i6x) | 4-40 thread, 5/16" Nylon Pan Head Slotted Screws | 2    | $6.04 for 100  |
 | [27175A112](https://www.mcmaster.com/#27175a112/=1dlkxcx) | 4-40 Through-Hole Threading Tap for plastic | 1 | $13.49 |
 | [27175A212](https://www.mcmaster.com/#27175a212/=1dlkxwl) | 4-40 Closed-End Hole Threading Tap for plastic | 1 | $13.49 |
 | [2546A23](https://www.mcmaster.com/#2546a23/=1dlkz1b) | Tap Wrench handle   | 1 | $17.88 |
