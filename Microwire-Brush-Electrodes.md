@@ -29,7 +29,7 @@ This original design for a chronically implantable microdrive was conceived by D
 
 <dl><img src="https://user-images.githubusercontent.com/7523776/42400195-a625ec16-813e-11e8-856b-a3141b8b0e41.jpeg" width=700>
 
-The original design was CNC machined from Ultem rods by the Section on Instrumentation at NIH. Since the design was published, it is now also manufactured by Hybex [Hybex Innovations](http://hybex.com/portfolio/chronic-microdrive/)(Canada) with improved materials and minor modifications, and retails for $742.00 each. As a lower cost alternative, we also provide .stl files for 3D-printing this version of the microdrive [here](), and a list of additional parts needed for assembly below:
+The original design was CNC machined from Ultem rods by the Section on Instrumentation at NIH. Since the design was published, it is now also manufactured by [Hybex Innovations](http://hybex.com/portfolio/chronic-microdrive/) (Canada) with improved materials and minor modifications, and retails for $742.00 each. As a lower cost alternative, we also provide .stl files for 3D-printing this version of the microdrive [here](), and a list of additional parts needed for assembly below:
 
 | Supplier | Part # | Description  | Quantity | Cost  |
 | -------- | ------ | ------------ | -------- | ----- |
