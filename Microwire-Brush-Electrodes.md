@@ -29,7 +29,7 @@ This original design for a chronically implantable microdrive was conceived by D
 
 <dl><img src="https://user-images.githubusercontent.com/7523776/42400195-a625ec16-813e-11e8-856b-a3141b8b0e41.jpeg" width=700>
 
-The original design was machined from Ultem by the Section on Instrumentation at NIH. Since the design was published, it is now also manufactured by Hybex [Hybex Innovations](http://hybex.com/portfolio/chronic-microdrive/)(Canada) with some modifications, and retails for $742.00 each. We provide .stl files for 3D-printing this version of the chamber [here](), and a list of additional parts needed below:
+The original design was CNC machined from Ultem rods by the Section on Instrumentation at NIH. Since the design was published, it is now also manufactured by Hybex [Hybex Innovations](http://hybex.com/portfolio/chronic-microdrive/)(Canada) with improved materials and minor modifications, and retails for $742.00 each. As a lower cost alternative, we also provide .stl files for 3D-printing this version of the microdrive [here](), and a list of additional parts needed for assembly below:
 
 | Supplier | Part # | Description  | Quantity | Cost  |
 | -------- | ------ | ------------ | -------- | ----- |
@@ -37,13 +37,14 @@ The original design was machined from Ultem by the Section on Instrumentation at
 | McMaster | [87065K42](https://www.mcmaster.com/#87065k42/=1do0pph) | 1/8" alumina ceramic rod, 12" | 1  | $20.94  | 
 | McMaster | [92482A264](https://www.mcmaster.com/#92482a264/=1do0t1r) | 0-80 thread, 5/32" brass round-head slotted screws | 4   | $8.57 per 25 |
 | McMaster | [92942A718](https://www.mcmaster.com/#92942a718/=1do0i6x) | 4-40 thread, 5/16" Nylon Pan Head Slotted Screws | 2    | $6.04 for 100  |
+| McMaster | [92991A105](https://www.mcmaster.com/#92991a105/=1do0vsv) | 4-40 thread, 3/16" Brass Cup-Point Set Screws | 4   | $6.63 for 50 |
 
 
 
-## Microdrive cap with embedded connectors
+## Microdrive cap with embedded connectors (2017)
 This cap is intended to protect the original cylindrical version of a chronically implanted microdrive, as described by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014), and currently sold by [Hybex](http://hybex.com/portfolio/chronic-microdrive/)). It additionally houses four 32-channel (36-pin) Omnetics connectors, allowing for up to 128-channel electrodes. It is intended for use with microwire brush arrays, as described by McMahon et al (2014) and currently sold by [MicroProbes](https://microprobes.com/products/multichannel-arrays/mba).
 
-<dl><img src="https://user-images.githubusercontent.com/7523776/42400195-a625ec16-813e-11e8-856b-a3141b8b0e41.jpeg" width=700>
+<dl><img src="" width=700>
  
 </dl>
 
@@ -51,7 +52,7 @@ The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.
 
 ---
 
-## Chamber base with detachable connector casing
+## Chamber base with detachable connector casing (2018)
 This design extends the footprint of the original cylindrical chamber, but in doing so provides sufficient space to place a detachable connector block, which holds up to four 32 channel Omnetics connectors (for 2x 64 channel bundles, or 1x 128 channel bundle). Making the connector block detachable facilitates electrode replacements, while keeping the connector block independent of the microdrive cap makes replacement of broken caps easier.
 
 Since the design is asymmetric, [two versions are provided](https://www.thingiverse.com/thing:2996902) (denoted by suffix A or B on the .stl files), allowing the electrode to be located either anterior-lateral, anterior medial, posterior-lateral, or posterior-medial, depending on your needs. Either version of the connector casing and cap can be used in order to angle the connectors in such a way as to maintain easy access (e.g. avoiding headposts). The base (i.e bottom surface) of the chamber base can be further customized prior to printing by applying boolean subtraction of either a skull model, or some approximation of the skull surface.
