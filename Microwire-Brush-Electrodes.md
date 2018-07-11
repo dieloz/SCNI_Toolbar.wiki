@@ -42,10 +42,16 @@ The original design was CNC machined from Ultem rods by the Section on Instrumen
 
 
 ## Microdrive cap with embedded connectors (2017)
-This cap is intended to protect the original cylindrical version of a chronically implanted microdrive, as described by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014), and currently sold by [Hybex](http://hybex.com/portfolio/chronic-microdrive/)). It additionally houses four 32-channel (36-pin) Omnetics connectors, allowing for up to 128-channel electrodes. It is intended for use with microwire brush arrays, as described by McMahon et al (2014) and currently sold by [MicroProbes](https://microprobes.com/products/multichannel-arrays/mba).
+This cap is intended to protect the original cylindrical version of a chronically implanted microdrive, as described by [McMahon et al., 2014](https://www.physiology.org/doi/10.1152/jn.00052.2014), and currently sold by [Hybex](http://hybex.com/portfolio/chronic-microdrive/)). It additionally houses four 32-channel (36-pin) Omnetics connectors, allowing for up to 128-channel electrodes. It is intended for use with microwire brush arrays, as described by McMahon et al (2014) and currently sold by [MicroProbes](https://microprobes.com/products/multichannel-arrays/mba), and any low-profile headstage that uses Omnetics 32-channel nano connectors (including [Intan RHD2164 64-channel boards](http://intantech.com/RHD2164_amp_board.html)).
 
 <dl><img src="" width=700>
- 
+
+The additional screws used to assemble this cap are as follows:
+
+| Supplier | Part # | Description  | Quantity | Cost  |
+| -------- | ------ | ------------ | -------- | ----- |
+| McMaster | []()   |              |          |       |
+
 </dl>
 
 The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968645). We have had good results printing prototypes of this design on the SCNI's FormLabs Form2 printer. For stronger materials that can be autoclaved prior to implantation, we've outsourced printing of the parts in carbon-PEEK ([Impossible Objects](http://impossible-objects.com/products-services/)) and Ultem 1010 ([Stratasys](http://www.stratasys.com/materials/search/ultem1010)). It should be noted that, despite earlier reports to the contraty (e.g. [Mulliken et al.,(2015)](https://www.sciencedirect.com/science/article/pii/S0165027014004324)), carbon-PEEK is now considered unsuitable for MR-compatibility due to it's conductivity.
