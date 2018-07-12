@@ -39,6 +39,13 @@ alt="Reward" width="30" height="30"/>   [Reward settings](https://github.com/Mon
 * [Open Ephys GUI](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/OpenEphys-Installation)
 * [TDT Synapse](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/TDTsynapse-Installation)
 * [DataPixx Tools]
+
+
+***
+
+### Procedure Guides
+* [Anesthetized Anatomical MRI]()
+* [Functional MRI]()
 * [NIF Stereo Projector Calibration](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/NIF-Stereo-Projector-Calibration-Guide)
 
 ***
