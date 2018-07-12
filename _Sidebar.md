@@ -28,7 +28,7 @@ alt="Reward" width="30" height="30"/>   [Reward settings](https://github.com/Mon
 
 [SCNI_Calibration.m]<br>
 [SCNI_FixTraining.m]<br>
-[SCNI_ShowImages.m]<br>
+[SCNI_ShowImages.m](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/SCNI_ShowImages)<br>
 [SCNI_PlayMovies.m](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/SCNI_PlayMovies)<br>
 [SCNI_BlockDesign.m]<br>
 
