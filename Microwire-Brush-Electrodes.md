@@ -34,6 +34,9 @@ The original design was CNC machined from Ultem rods by the Section on Instrumen
 | Supplier | Part # | Description  | Quantity | Cost  |
 | -------- | ------ | ------------ | -------- | ----- |
 | Misumi | [CSHLWH-PEEK-M4-16]() | M4, 15mm PEEK socket cap hex screw | 1    | $2.30  |
+| McMaster | [27175A512](https://www.mcmaster.com/#27175a512/=1dol2kj) | M4 x 0.7 mm through-hole tap | 1 | $15.71 |
+| McMaster | [27175A112](https://www.mcmaster.com/#27175a112/=1dol3mz) | 4-40 through hole tap | 1 | $13.49 |
+| Grainger | [53MM63](https://www.grainger.com/product/WIDIA-GTD-0-80-Tap-53MM63) | 0-80 thread tap | 1 | $20.30 |
 | McMaster | [87065K42](https://www.mcmaster.com/#87065k42/=1do0pph) | 1/8" alumina ceramic rod, 12" | 1  | $20.94  | 
 | McMaster | [92482A264](https://www.mcmaster.com/#92482a264/=1do0t1r) | 0-80 thread, 5/32" brass round-head slotted screws | 4   | $8.57 per 25 |
 | McMaster | [92942A718](https://www.mcmaster.com/#92942a718/=1do0i6x) | 4-40 thread, 5/16" Nylon Pan Head Slotted Screws | 2    | $6.04 for 100  |
@@ -50,7 +53,9 @@ The additional screws used to assemble this cap are as follows:
 
 | Supplier | Part # | Description  | Quantity | Cost  |
 | -------- | ------ | ------------ | -------- | ----- |
-| McMaster | []()   |              |          |       |
+| McMaster | [94609A848](https://www.mcmaster.com/#94609a848/=19vdkco)   | 10-32 Thread Size, 1/8" Long nylon round head slotted screw | 1       | $6.84 per 100    |
+| McMaster | [96295A705](https://www.mcmaster.com/#96295a705/=1dol05j) | Low-Profile, M3 x 0.5 mm Thread, 3 mm Long Nylon Cheese Head Slotted Screws | 4    | $8.16 per 100 |
+| McMaster | [92991A106](https://www.mcmaster.com/#92991a106/=1dol13w) | 4-40 Thread, 1/4" Long Brass Cup-Point Set Screws | 8 | $6.08 per 50 |
 
 </dl>
 
@@ -90,5 +95,9 @@ The parts required for finishing and assembly of the connector casing are availa
 ---
 ### Multi-nanodrive
 The concept for the nanodrive -an even smaller drive system than the original microdrive described in McMahon et al. (2014)- came from David Ide in the NIH Section on Instrumentation. The need for targeting multiple sites in close proximity to each other in the same hemisphere lead to the expansion of that design into the multi-nanodrive. The drive screws are nylon 4-40 thread with the head of your choice.
+
+| Part Number   | Description     | Quantity      | Cost     |
+| ------------- | --------------- | ------------- | -------- |
+| [94735A713](https://www.mcmaster.com/#94735a713/=1c61h10) | Phillips, 2-56 Thread, 3/4" Long nylon pan head screws | One per drive | $5.70 per 100 |
 
 ### References
