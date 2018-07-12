@@ -12,6 +12,7 @@
 * Get the ketamine from the controlled substances locker (if authorized).
 * Draw the necessary amounts of each drug into each syringe and carefully recap (do not use your hands to recap needles!), labelling the pump end of the syringe with a sharpie to identify which drug is in each.
 * Record in the ledger which vial of Ketamine was used and how much was withdrawn.
+* Take the MR-compatible stereotax from the prep-room cabinet.
 
 ### Administer the drugs
 * For a  10kg animal, the following drugs should be administered via intramuscular injection:
@@ -23,6 +24,9 @@
 * When the animal is sufficiently sedated, lift out of the cage by the arms, being careful not to hit any part of the animal on the cage.
 * Lay the animal down in the cart and cover with blanket.
 * Take the animal’s chart with you to the scanner.
+
+### At the scanner
+* See instructions for placing an anesthetized animal in a stereotax.
 
 ### Return the animal to its cage
 * After returning the animal to its homecage, give a final intramuscular injection of: 
