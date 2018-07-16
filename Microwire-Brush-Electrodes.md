@@ -104,7 +104,7 @@ The parts required for finishing and assembly of the connector casing are availa
 
 ---
 ### Multi-nanodrive
-The concept for the nanodrive -an even smaller drive system than the original microdrive described in McMahon et al. (2014)- came from David Ide in the NIH Section on Instrumentation. The need for targeting multiple sites in close proximity to each other in the same hemisphere lead to the expansion of that design into the multi-nanodrive. The drive screws are nylon 4-40 thread with the head of your choice.
+The concept for the nanodrive -an even smaller drive system than the original microdrive described in McMahon et al. (2014)- was inspired by the [EDDS Array Drive](https://microprobes.com/products/multichannel-arrays/edds). The need for targeting multiple sites in close proximity to each other in the same hemisphere lead to the expansion of the into the multi-nanodrive. The drive screws are nylon 4-40 thread with the head of your choice.
 
 | Part Number   | Description     | Quantity      | Cost     |
 | ------------- | --------------- | ------------- | -------- |
@@ -116,3 +116,4 @@ The concept for the nanodrive -an even smaller drive system than the original mi
 * Bondar IV, Leopold DA, Richmond BJ, Victor JD, Logothetis NK (2009). [Long-Term Stability of Visual Pattern Selective Responses of Monkey Temporal Lobe Neurons.](https://doi.org/10.1371/journal.pone.0008222)
 * McaMahon DBT, Afuwape OAT, Ide DC, Leopold DA (2014). [One month in the life of a neuron: longitudinal single-unit electrophysiology in the monkey visual system.](https://doi.org/10.1152/jn.00052.2014)
 * Mulliken GH, Bichot NP, Ghadooshahy A, Sharmab J, Kornblith S, Philcock M, Desimone R (2015). [Custom-fit radiolucent cranial implants for neurophysiological recording and stimulation.](https://doi.org/10.1016/j.jneumeth.2014.12.011)
+* Englitz B, David S, Depireux DA, Shamma SA (2011). [The Array Drive : Optimizing the Yield and Flexibility of Chronic, Multielectrode Array Recordings](http://www.open-ephys.org/multielectrode-array-drive/)
