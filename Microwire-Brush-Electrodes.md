@@ -93,6 +93,8 @@ The parts required for finishing and assembly of the connector casing are availa
 | ------------- | --------------- | ------------- | -------- |
 | [93939A714](https://www.mcmaster.com/#93939a714/=1dlkuka) | 4-40 thread, 1/4" nylon Narrow Fillister Head Slotted Screws  | 8 per chamber   | $5.99 for 100     |
 | [92942A718](https://www.mcmaster.com/#92942a718/=1do0i6x) | 4-40 thread, 5/16" Nylon Pan Head Slotted Screws | 2    | $6.04 for 100  |
+| [95862A533](https://www.mcmaster.com/#95862a533/=1dqmvzu) | 1/4"-20, 11/32" Long Slotted Nylon Plastic Flat-Tip Set Screws | 1 | $7.80 per 100 |
+|[27175A218](https://www.mcmaster.com/#27175a218/=1dqn65l) | 1/4"-20 Closed-End Hole Tap for plastic | 1 | $12.44 |
 | [27175A112](https://www.mcmaster.com/#27175a112/=1dlkxcx) | 4-40 Through-Hole Threading Tap for plastic | 1 | $13.49 |
 | [27175A212](https://www.mcmaster.com/#27175a212/=1dlkxwl) | 4-40 Closed-End Hole Threading Tap for plastic | 1 | $13.49 |
 | [2546A23](https://www.mcmaster.com/#2546a23/=1dlkz1b) | Tap Wrench handle   | 1 | $17.88 |
@@ -106,6 +108,7 @@ The concept for the nanodrive -an even smaller drive system than the original mi
 | Part Number   | Description     | Quantity      | Cost     |
 | ------------- | --------------- | ------------- | -------- |
 | [94735A713](https://www.mcmaster.com/#94735a713/=1c61h10) | Phillips, 2-56 Thread, 3/4" Long nylon pan head screws | One per drive | $5.70 per 100 |
+|[27175A111](https://www.mcmaster.com/#27175a111/=1dqn799) | 2-56 Thread, Through-Hole Threading Tap for plastic | 1 | $20.29 |
 
 ### References
 * Bondar IV, Leopold DA, Richmond BJ, Victor JD, Logothetis NK (2009). [Long-Term Stability of Visual Pattern Selective Responses of Monkey Temporal Lobe Neurons.](https://doi.org/10.1371/journal.pone.0008222)
