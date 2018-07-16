@@ -4,6 +4,7 @@
 * [Microdrive cap with embedded connectors (2017)](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Microwire-Brush-Electrodes#microdrive-cap-with-embedded-connectors-2017)
 * [Chamber base with detachable connector casing (2018)](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Microwire-Brush-Electrodes#chamber-base-with-detachable-connector-casing-2018)
 * [Multi-nanodrives](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Microwire-Brush-Electrodes#multi-nanodrive)
+* [References](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Microwire-Brush-Electrodes#references)
 
 ### Electrode development
 The microwire 'brush' array electrodes that are now commonly used in the SCNI were initially developed in collaboration with Igor Bondar and first reported by [Bondar et al., 2009](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008222). The concept is to take a bundle of insulated microwires and insert them into the brain through a guide tube. As the electrode tip is lowered, the individual wires splay out in the tissue, allowing for stable isolation of extracellular spiking activity for a local population of neurons over long time periods. Each microwire consists of a nickel-chromium-aluminum core of 12.5 µm diameter, insulated with polyimide by the manufacturer (‘IsaOhm’, Isabellenhuete, Germany). These electrodes are currently commercially available from [MicroProbes, MD](https://microprobes.com/products/multichannel-arrays/mba) in lengths from 2.5 mm to 120 mm.
@@ -110,6 +111,7 @@ The concept for the nanodrive -an even smaller drive system than the original mi
 | [94735A713](https://www.mcmaster.com/#94735a713/=1c61h10) | Phillips, 2-56 Thread, 3/4" Long nylon pan head screws | One per drive | $5.70 per 100 |
 |[27175A111](https://www.mcmaster.com/#27175a111/=1dqn799) | 2-56 Thread, Through-Hole Threading Tap for plastic | 1 | $20.29 |
 
+---
 ### References
 * Bondar IV, Leopold DA, Richmond BJ, Victor JD, Logothetis NK (2009). [Long-Term Stability of Visual Pattern Selective Responses of Monkey Temporal Lobe Neurons.](https://doi.org/10.1371/journal.pone.0008222)
 * McaMahon DBT, Afuwape OAT, Ide DC, Leopold DA (2014). [One month in the life of a neuron: longitudinal single-unit electrophysiology in the monkey visual system.](https://doi.org/10.1152/jn.00052.2014)
