@@ -9,7 +9,7 @@
 
 ### Data conversion
 * [Neo](http://neuralensemble.org/neo/)
-* [OpenElectrophy]http://neuralensemble.org/OpenElectrophy/
+* [OpenElectrophy](http://neuralensemble.org/OpenElectrophy/
 
 ### Spike-sorting
 * [Tridesclous](https://github.com/tridesclous/tridesclous)
