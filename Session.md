@@ -1,0 +1,1 @@
+The `Session` panel stored information specific to the current experimental session. Today's date will automatically appear, but the user must input a `Subject ID` before any experiments can be run. Doing so will create a new folder inside the user's `Data directory`, which is specified in the `User` panel.
