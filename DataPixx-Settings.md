@@ -6,7 +6,7 @@ The Datapixx Settings window enables users to easily load, edit, and save channe
 
 ## Top panel
 
-The top panel contains 5 control elements. On the right hand side, coloured boxes indicate whether: 
+The top panel contains six control elements. On the right hand side, coloured boxes indicate whether: 
 1. The Datapixx Matlab functions are saved to the Matlab path on the local machine
 2. The DataPixx2 hardware is connected and powered on
 3. The DataPixx2's digital out is connected directly to a TDT RZ2's digital in, via DB25 cable
