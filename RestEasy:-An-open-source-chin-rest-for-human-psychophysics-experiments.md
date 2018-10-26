@@ -5,9 +5,8 @@ In behavioural psychophysics experiments it is often critical for observers to m
 
 (Disclaimer: Ophthalmic instruments have utilized this general type of chin-rest design since at least the 19th Century).
 
-
-![RestEasy 1](https://user-images.githubusercontent.com/7523776/47596996-c0375000-d958-11e8-9c59-10a1b2cb8ea6.png)
-![RestEasy 2](https://user-images.githubusercontent.com/7523776/47596997-c0375000-d958-11e8-94fc-c534bc2899f9.png)
+<img src="https://user-images.githubusercontent.com/7523776/47596997-c0375000-d958-11e8-94fc-c534bc2899f9.png"  alt="RestEasy" width="428"/>
+<img src="https://user-images.githubusercontent.com/7523776/47596996-c0375000-d958-11e8-9c59-10a1b2cb8ea6.png"  alt="RestEasy" width="400"/>
 
 Fortunately, it is relatively easy to produce a chin rest of comparable strength and functionality at a fraction of the cost, without compromising aesthetics and with only minimal user assembly required. The open-source _RestEasy_ design is intended for those who lack either the funds, time, or access to a machine shop to design and produce their own chin rest. All component parts can be ordered online (see below) and fall into two categories: 
 
