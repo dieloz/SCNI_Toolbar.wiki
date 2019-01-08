@@ -10,7 +10,8 @@ ls -l``
 (N.B. It is possible to download newer drivers from the [NVidia website](https://www.nvidia.com/Download/index.aspx?lang=en-us), but this is not recommended due to NVidia's long and illustrious history of releasing unstable drivers that contain bugs and will ruin your experiments and your life). 
 3. After copying (or -at your own risk- downloading) the appropriate drivers, change permissions for the drivers:
 ``chmod 755 NVIDIA-Linux-x86_64-3XX.XX.run``
-4. Run the driver installation by typing ``./NVIDIA-Linux-x86_64-3XX.XX.run``
+4. Run the driver installation by typing ``./NVIDIA-Linux-x86_64-3XX.XX.run -no-unified-memory``
+5. At each prompt in the NVidia driver installation process, select "OK".
 
 ### 3. Copy a working Xorg config file
 ``cd /etc/X11/
