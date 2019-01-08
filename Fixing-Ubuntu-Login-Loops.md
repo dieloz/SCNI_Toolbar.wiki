@@ -8,8 +8,8 @@
 ls -l``
 2. If you do not see the *correct* NVidia drivers in the Downlaods folder, you will need to download them from the [NVidia website](https://www.nvidia.com/Download/index.aspx?lang=en-us). As of January 2019, all SCNI Ubuntu PCs are installed with NVidia GeForce GTX1080 cards and use **64-bit Linux driver version 384.98**.
 3. After downloading the appropriate drivers, change permissions for the drivers:
-``chmod 755 NVIDIA-Linux-x86_64-3XX.XX``
-4. 
+``chmod 755 NVIDIA-Linux-x86_64-3XX.XX.run``
+4. Run the driver installation by typing ``./NVIDIA-Linux-x86_64-3XX.XX.run``
 
 ### 3. Copy a working Xorg config file
 ``cd /etc/X11/
