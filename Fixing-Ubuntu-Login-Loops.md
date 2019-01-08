@@ -16,6 +16,7 @@ ls -l``
 cp xorg.conf.nvidia-xconfig-original xorg.conf``
 
 ### 4. Remove files from Lab user directory
-``cd /home/lab
-rm -rf .compiz/
+1. Change directory: ``cd /home/lab``
+2. List all files in directory: ``ls -la``
+3. If any of the following files exist, delete them: ``rm -rf .compiz/
 rm -rf .ICEauthority .Xauthority .gnupg``
