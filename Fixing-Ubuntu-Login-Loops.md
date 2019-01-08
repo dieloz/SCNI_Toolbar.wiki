@@ -13,9 +13,9 @@ ls -l``
 
 ### 3. Copy a working Xorg config file
 ``cd /etc/X11/
-cp xorg.conf.nvidia-xconfig-original xorg.conf
+cp xorg.conf.nvidia-xconfig-original xorg.conf``
 
 ### 4. Remove files from Lab user directory
-``cd /hom/lab
+``cd /home/lab
 rm -rf .compiz/
 rm -rf .ICEauthority .Xauthority .gnupg``
