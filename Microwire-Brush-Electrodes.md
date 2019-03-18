@@ -67,7 +67,7 @@ The additional screws used to assemble this cap are as follows:
 
 </dl>
 
-The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968645). We have had good results printing prototypes of this design on the SCNI's FormLabs Form2 printer. For stronger materials that can be autoclaved prior to implantation, we've outsourced printing of the parts in carbon-PEEK ([Impossible Objects](http://impossible-objects.com/products-services/)) and Ultem 1010 ([Stratasys](http://www.stratasys.com/materials/search/ultem1010)). It should be noted that, despite earlier reports to the contraty (e.g. [Mulliken et al.,(2015)](https://www.sciencedirect.com/science/article/pii/S0165027014004324)), carbon-PEEK is now considered unsuitable for MR-compatibility due to it's conductivity.
+The .stl files for 3D-printing can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968645). We have had good results printing prototypes of this design on the SCNI's FormLabs Form2 printer. For stronger materials that can be autoclaved prior to implantation, we've outsourced printing of the parts in carbon-PEEK ([Impossible Objects](http://impossible-objects.com/products-services/)) and Ultem 1010 ([Stratasys](http://www.stratasys.com/materials/search/ultem1010)). It should be noted that, despite earlier reports to the contrary (e.g. [Mulliken et al.,(2015)](https://www.sciencedirect.com/science/article/pii/S0165027014004324)), carbon-PEEK is now considered unsuitable for MR-compatibility due to it's conductivity.
 
 ---
 
