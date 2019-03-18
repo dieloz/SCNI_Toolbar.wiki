@@ -8,7 +8,7 @@ To address the first issue, we turned to Pupil Labs for eye tracking, and Optitr
 
 
 ### 2) A light-weight head-mounted eye tracker for NHPs
-The SCNI typically uses 'Primate mount' EyeLink II cameras from SR Research in neurophysiology rigs. However, while these cameras were intended to be potentially worn head-mounted on human subjects, they are relatively large and heavy, thus obstructing the visual field and putting stain on the wearer. We therefore opted to use a new open-source system from Pupil Labs. The many of the camera specs are comparable to those of the EyeLink II (see below), but they are substantially smaller and lighter. This allows them to be discretely mounted below the eye with a direct line of sight - thus avoiding the need for cumbersome and delicate hot mirrors. 
+The SCNI typically uses 'Primate mount' EyeLink II cameras from SR Research in neurophysiology rigs. However, while these cameras were intended to be potentially worn head-mounted on human subjects, they are relatively large and heavy, thus obstructing the visual field and putting strain on the wearer. We therefore opted to use a new open-source system from Pupil Labs. Many of the camera specs are comparable to those of the EyeLink II (see below), but the hardware are substantially smaller and lighter. This allows them to be discretely mounted below the eye with a direct line of sight - thus avoiding the need for cumbersome and delicate hot mirrors, while still minimizing occlusion of the subject's visual field. 
 
 
 |                    | SR Research EyeLink II | Pupil Labs          |
