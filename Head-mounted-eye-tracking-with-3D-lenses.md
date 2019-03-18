@@ -17,5 +17,6 @@ The SCNI typically uses 'Primate mount' EyeLink II cameras from SR Research in n
 | Gaze accuracy      |                0.5 deg |             0.6 deg |
 | Gaze precision     |               0.01 deg |            0.08 deg |
 | Camera Latency     |                   3 ms |              4.5 ms |
+| Weight             |                  XXX g |                32 g |
 | Cost               |                 $20,000|               $2,000|
 
