@@ -103,8 +103,8 @@ The parts required for finishing and assembly of the connector casing are availa
 | [30565A211](https://www.mcmaster.com/#30565a211/=1dll3qr) | 1mm diameter drill bit | 1 | $1.79 |
 
 ---
-### Multi-nanodrive
-The concept for the nanodrive -an even smaller drive system than the original microdrive described in McMahon et al. (2014)- was inspired by the [EDDS Array Drive](https://microprobes.com/products/multichannel-arrays/edds). The need for targeting multiple sites in close proximity to each other in the same hemisphere lead to the expansion of the into the multi-nanodrive. The drive screws are nylon 4-40 thread with the head of your choice.
+### Multidrive
+The concept for the multidrive -an even smaller drive system than the original microdrive described in McMahon et al. (2014)- was inspired by the [EDDS Array Drive](https://microprobes.com/products/multichannel-arrays/edds). The need for targeting multiple sites in close proximity to each other in the same hemisphere lead to development of the multidrive. The drive screws are PEEK 4-40 thread machine heads, which pass through a 3D-printed thermoplastic drive shuttle. The wings of the shuttle keep it locked inside the drive shaft, while a channel on the front surface allows close mating with the electrode shaft, which is epoxied directly to it. 
 
 | Part Number   | Description     | Quantity      | Cost     |
 | ------------- | --------------- | ------------- | -------- |
