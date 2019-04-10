@@ -6,7 +6,7 @@ When you recorded your neurophysiology data in the SCNI lab, it was saved to the
 
 2. **Transfer TDT files to Nifstorage**. In addition to the raw neural data that is saved to .sev binary files on the RS4, TDT saves downsampled LFP, online-sorted spikes, analog and digital inputs (including event codes) to proprietary files on the local PC running Synapse. To convert these data into a Matlab-readable format that is of use, we need a Windows PC with Matlab installed. The NIF server Nifsort1 is the best option for this purpose. 
 
-
+`vnc://nifsort1.nimh.nih.gov`
 
 ## Spike-sorting
 We use the spike-sorting algorithm [WaveClus](https://github.com/csn-le/wave_clus) to sort data from chronically implanted [microwire brush array electrodes](https://github.com/MonkeyGone2Heaven/OpenStereotaxy/wiki/Microwire-Brush-Array-Electrodes). We have implemented a version of this code that can run on [Biowulf](https://hpc.nih.gov/systems/) - the NIH's high-performance computer cluster- hosted in a repository called [SortSpikes](https://github.com/nimh-nif/SortSpikes/wiki). See the Wiki on that page for full instructions.
