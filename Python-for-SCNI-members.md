@@ -1,10 +1,13 @@
 ### 1.0. Installation: 
 
 * Download and install [Anaconda](http://continuum.io/downloads) from Continuum Analytics. This is an open source package and environment manager that will make installing various Python libraries much easier. When Anaconda is installed, open a terminal window and run an update by typing:
+```
 conda update conda
-
+```
 * Install [IPython](http://ipython.org/install.html) using conda. IPython provides extensions to the Python programming language that make working interactively convenient and efficient. 
+```
 conda update ipython
+```
 
 * Install/ update some other libraries that we will use:
 
