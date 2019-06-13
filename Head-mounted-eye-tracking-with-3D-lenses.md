@@ -21,8 +21,8 @@ The SCNI typically uses 'Primate mount' EyeLink II cameras from SR Research in [
 
 The eye cameras are very small and can be easily removed from the black 3D-printed casing provided by PupilLabs for human head-mounted use. Instead, we designed a lower-profile camera casing to integrate with the 3D glasses frames that the macaque subjects wear, as seen in the photos below.
 
-<img align="left" src="https://user-images.githubusercontent.com/7523776/59470604-31534700-8e06-11e9-8e64-c98ddb587d71.jpg" width="400" alt="PupilLabs camera">
-<img align="left" src="https://user-images.githubusercontent.com/7523776/59470605-31ebdd80-8e06-11e9-9582-cdebc8f42a94.jpg" width="400" alt="PupilLabs camera"><br><br>
+<img align="left" src="https://user-images.githubusercontent.com/7523776/59470604-31534700-8e06-11e9-8e64-c98ddb587d71.jpg" width="300" alt="PupilLabs camera">
+<img align="left" src="https://user-images.githubusercontent.com/7523776/59470605-31ebdd80-8e06-11e9-9582-cdebc8f42a94.jpg" width="300" alt="PupilLabs camera"><br><br><br><br><br><br><br><br><br><br>
 
 ---
 ### Macaque 3D glasses frames
