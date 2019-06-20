@@ -1,10 +1,7 @@
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Systems/Logo_SCNI_Toolbar.png" alt="SCNI_Toolbar" width="100" height="50"/>
 
-
 ### [Home](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki)
-
 ***
-
 ### Panels
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Play.png" alt="Run" width="30" height="30"/>   [Actions](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Actions)<br>
 <img src="https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/blob/master/SCNI_Subfunctions/Icons/Debug.png" alt="Debug" width="30" height="30"/>   [Modes](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Modes)<br>
