@@ -1,9 +1,13 @@
-Overview:
+### Overview:
 * [Summary](#summary)
 * [Materials](#materials)
+     * [Custom produced plastic parts](#custom-produced-plastic-parts)
+     * [Commercially available parts](#commercially-available-parts)
 * [Assembly](#assembly)
+     * [Finishing 3D-printed parts](#finishing-3D-printed-parts)
+     * [Part assembly](#part-assembly)
 
-
+---
 ### Summary
 
 In behavioural psychophysics experiments it is often critical for observers to maintain a stable head position in relation to the stimulus, both within and across experimental sessions. Further, behavioural performance can be significantly affected by attention and fatigue, so it is important to ensure that observers remain as comfortable as possible throughout an experiment. However, there are few commercially available options for chin rests, and -being a specialist item- those that do exist are often substantially overpriced:
@@ -23,6 +27,8 @@ These include machined, extruded, black-anodized aluminium profile, fittings, ma
 
 **2) Custom designed plastic components**
 The design of the custom components was generated in the open-source CAD package [FreeCAD](https://www.freecadweb.org/), and the original file is provided to allow users to make alterations to fit their specific needs. Additionally, .STL (stereolithography) files ready for immediate 3D-printing can be [downloaded](https://www.thingiverse.com/thing:2968729), which can be sent to either your institution's machine shop or your nearest prototype manufacturer/ 3D-printing service (see links below) for production.
+
+The standard version of the _RestEasy_ chin rest clamps to the edge of table surfaces between 0-2" thick, offers adjustable-height chin and forehead rests (up to a maximum determined by the length of aluminum profile used) and is 12" wide. Further variations can be created by editing the CAD file provided.
 
 ---
 ## Materials
