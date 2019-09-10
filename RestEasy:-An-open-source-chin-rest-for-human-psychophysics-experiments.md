@@ -1,3 +1,11 @@
+Overview:
+* [Summary](#summary)
+* [Materials](#materials)
+* [Assembly](#assembly)
+
+
+### Summary
+
 In behavioural psychophysics experiments it is often critical for observers to maintain a stable head position in relation to the stimulus, both within and across experimental sessions. Further, behavioural performance can be significantly affected by attention and fatigue, so it is important to ensure that observers remain as comfortable as possible throughout an experiment. However, there are few commercially available options for chin rests, and -being a specialist item- those that do exist are often substantially overpriced:
 * The [Headspot](https://www.opt.uh.edu/research/uhcotech/headspot/) from the University of Houston’s School of Optometry is a popular and elegantly designed solution, but at $600 (for the basic version, plus $100 for size modifications and up to $300 for shipping) it is not particularly economical, especially for labs that require multiple chin rests. 
 * Similarly, the 'Tower Mount' from [SR Research](https://www.sr-research.com/products/eyelink-1000-plus/) ($600) integrates EyeLink video-based eye tracking into a chin rest, but is excessively priced.
@@ -16,14 +24,14 @@ These include machined, extruded, black-anodized aluminium profile, fittings, ma
 **2) Custom designed plastic components**
 The design of the custom components was generated in the open-source CAD package [FreeCAD](https://www.freecadweb.org/), and the original file is provided to allow users to make alterations to fit their specific needs. Additionally, .STL (stereolithography) files ready for immediate 3D-printing can be [downloaded](https://www.thingiverse.com/thing:2968729), which can be sent to either your institution's machine shop or your nearest prototype manufacturer/ 3D-printing service (see links below) for production.
 
-
+---
 ## Materials
 
 ### Custom produced plastic parts
 There are five custom-designed parts to the RestEasy, that need to be custom manufactured in plastic. The parts can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968729) as stereolithography (.stl) files ready for 3D printing, or the [FreeCAD](https://www.freecadweb.org/) (.FCStd) parametric file for further editing. These plastic parts will be the most expensive components, depending on the availability of local prototyping facilities. Since they will be in contact with participants' chin and forehead, they need to be strong and comfortable against the skin. Here are some options for achieving this in ascending order of cost (and summarized in the table below):
 
 **1)	3D printing**
-The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers. If you do not have access to a suitable 3D printer, you can order 3D prints online from prototyping services such as those listed below.
+The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers. If you do not have access to a suitable 3D printer, you can order 3D prints online from prototyping services such as those listed below. When 3D printing load-bearing parts, consider orienting them on the scanner bed such that the axes that will experience the greatest force are orthogonal to the printer's Z-axis.
 
 **2)	Cast Urethane molding**
 Cast urethane has material properties similar to hard-tooled production plastics, but is quicker and cheaper than injection molding, making it ideal for low-volume production. High temperature ABS is a good option here for maximum tensile strength and a smooth black finish. The molded components of the commercially available HeadSpot are cast from GT-80R polyurethane, which is also an option.
@@ -60,7 +68,7 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |8020.net     |[20-2020-Black-FB](https://8020.net/shop/20-2020-black-fb.html#)     | 20x20mm black aluminium profile x 600mm, 15mm M5 holes | 2        | $15.77       |
 |McMaster     |[5537T14](https://www.mcmaster.com/#5537t14/=1dcrzkj)         | Snap on black plastic end caps             | 2        | $0.98        |
 |McMaster     |           | Slider threaded, 35mm long (accepts M3)          | 2        |              |
-|McMaster     |                | Three lobed knob with M5 tapped hole             | 4        | $2.35        |
+|McMaster     |           | Three lobed knob with M5 tapped hole             | 4        | $2.35        |
 
 ### Imperial version
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
@@ -83,3 +91,17 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
 | ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
 |McMaster     |[93762A100](https://www.mcmaster.com/#93762a100/=1ddrxz7) | 1/4" Black-Oxide Steel Sleeve Washer | 4  | $6.35  |
+
+---
+## Assembly
+
+### Finishing 3D-printed parts
+Depending on the 3D-printing method used, some parts may have expanded or contracted. Additionally, some surfaces may have a rough laminar structure with high friction. To ensure a good fit and minimize mechanical resistance between parts, it may therefore be necessary to manually finish some surfaces. For smoothing surfaces or removing material, sanding and/or filing may help. All of the holes in the plastic parts of this design are through-holes, meaning that they should be big enough for the corresponding threaded parts to pass through easily with little friction. Check the fit of all parts before assembly and if necessary, drill the holes to enlarge them.
+
+
+### Part assembly
+**1. Clamps.** Each of the aluminium profile pieces should have a tapped hole (1/4"-20 thread) 1.5" deep at one end. Insert this end into the square slot on top of the plastic clamp. Insert a 1/4"-20 button head hex screw through the corresponding sized washer, and then up through the hole in the top half of the plastic clamp and screw into the aluminum profile. Next, insert the 3/8"-16 threaded steel rod through the hole in the lower half of the plastic clamp and through a 3/8"-16 hex nut, before screwing on one of the leveling feet. On the lower end of the rod, attach the plastic 5-arm knob. You may wish to place a small drop of super glue around the outer surface of the 3/8"-16 hex nut, just to secure it in place, but be careful not to get any glue on the thread. Repeat this process for the other half of the stand.
+
+**2. Chin rest.** Slide the 1/4"-20 hex nut into the small slot on the side of the chin rest cup that faces the subject. You may need to remove any 3D-printer support materials from inside this slot before hand. You will need to jiggle the hex nut around a little until it's lined up with the hole in the base of the chin cup. Next, line up the groove on the bottom of the chin cup with the groove on the horizontal chin rest support bar. Insert the threaded plastic 4-arm knob through the slot in the chin rest support bar and into the hole in the base of the chin rest cup. With the hex nut lined up, screw the 4-arm knob into it.
+
+**3. Side posts.** For each side of each horizontal support bar, insert one of the plastic 3-arm knobs through the hole on the outer side. On the inside of the post slot, screw the 3-arm knob thread loosely into a slide in T-nut. Next, insert the aluminium profile posts into the post holes, lining the T-nut up with the T-slot of the profile. Once both sides of both horizontal bars are inserted, attach the plastic end caps to the ends of the aluminium profile.
