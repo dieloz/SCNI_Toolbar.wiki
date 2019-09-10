@@ -65,20 +65,18 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 ### Imperial version
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
 | ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
-|8020.net     |[1010-S-Black-FB](https://8020.net/shop/1010-s-black-fb.html#) | 1x1" black aluminium profile x 24", 1/4"-20 holes | 2        | $13.47    |
+|8020.net     |[1010-S-Black-FB](https://8020.net/shop/1010-s-black-fb.html#) | 1x1" black aluminium profile x 24", with tapped 1/4"-20 end holes | 2        | $13.47    |
 |8020.net     |[2015-Plain](https://8020.net/shop/2015-plain.html) | Bolt retained black plastic end caps             | 2        | $1.20    |
-|8020.net     |[6491](https://8020.net/shop/6491.html#product_tabs_additional_tabbed) | Linear bearing pad | 4    | $1.90    |
 |8020.net     |[3382](https://8020.net/shop/3382.html)  | 1/4"-20 slide in T-nut  | 4    | $0.21  |
 |McMaster  | [91255A545](https://www.mcmaster.com/#91255a545/=1dcsfsg)    | 1/4"-20 button head hex screws, 2" long (10 pack)  | 1    | $8.37  |
-|McMaster  | [90770A029](https://www.mcmaster.com/#90770a029/=1dctm7i)    | Alloy 20 Stainless Steel Washer 1/4" (5 pack)     | 1     | $5.56     |
 |McMaster    |[57715K44](https://www.mcmaster.com/#57715k44/=1ddrpgh) | Plastic 3-arm knob 1/4"-20 thread, 3/4" long   | 4     | $1.05    |
 |McMaster    |[59625K76](https://www.mcmaster.com/#59625k76/=1dds4co) | Plastic 5-arm knob 3/8"-16 thread | 2    | $1.49  |
+|McMaster    |[2454k66](https://www.mcmaster.com/2454k66) | Plastic 4-arm knob 1/4"-20 thread, 1 1/4" long  | 1 | $2.70 |
 |McMaster    |[95505A603](https://www.mcmaster.com/#95505a603/=1dds9g1) | Steel hex nuts, 3/8"-16 thread (100 pack) | 1  | $5.76 |
-|McMaster    |[2454k71](https://www.mcmaster.com/2454k71) | Plastic 4-arm knob 1/4"-20 thread, 1" long  | 1 | $2.70 |
-|McMaster    |[91855a550](https://www.mcmaster.com/91855a550) | Cap nuts, 3/8"-16   | 2  | $1.44 |
+|McMaster    |[6103k172](https://www.mcmaster.com/6103k172) | Leveling feet, 3/8"-16 threaded | 2 | $6.10 |
+|McMaster    | [98750a070](https://www.mcmaster.com/98750a070) | 4", 3/8"-16 threaded steel rod | 2 | $2.10 |
 |McMaster    |[90101A243](https://www.mcmaster.com/#90101a243/=1dds6md) | Thin lock nuts, 3/8"-16 thread, pack of 25 | 1  | $6.23 | 
-|McMaster  | [23015T66](https://www.mcmaster.com/#23015t66/=1dd08af) | Leveling feet 3/8"-16 thread, 3" long (4 pack) | 1   | $5.66  |
-|      |      |          | <b>TOTAL =</b> | <b>$76.54</b>   |
+|      |      |          | <b>TOTAL =</b> | <b>$76.78</b>   |
 
 ### Optional Extras
 
