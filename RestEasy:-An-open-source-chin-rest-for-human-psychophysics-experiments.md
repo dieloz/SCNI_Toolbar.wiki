@@ -13,7 +13,7 @@
 In behavioural psychophysics experiments it is often critical for observers to maintain a stable head position in relation to the stimulus, both within and across experimental sessions. Further, behavioural performance can be significantly affected by attention and fatigue, so it is important to ensure that observers remain as comfortable as possible throughout an experiment. However, there are few commercially available options for chin rests, and -being a specialist item- those that do exist are often substantially overpriced:
 * The [Headspot](https://www.opt.uh.edu/research/uhcotech/headspot/) from the University of Houston’s School of Optometry is a popular and elegantly designed solution, but at $600 (for the basic version, plus $100 for size modifications and up to $300 for shipping) it is not particularly economical, especially for labs that require multiple chin rests. 
 * Similarly, the 'Tower Mount' from [SR Research](https://www.sr-research.com/products/eyelink-1000-plus/) ($600) integrates EyeLink video-based eye tracking into a chin rest, but is excessively priced.
-* Lighter weight chin rests such as those from [Richmond Products](https://www.good-lite.com/Details.cfm?ProdID=1053) ($247), which are intended for ophthalmic use (where the patient typically remains still) may be too flimsy for repeated use in a behavioural psychophysics setting. 
+* Lighter weight chin rests such as those from [Richmond Products](https://www.good-lite.com/Details.cfm?ProdID=1053) ($247), which are intended for ophthalmic use (where the patient typically remains still) may be too flimsy for extended use in a behavioural psychophysics setting. 
 
 (Disclaimer: Ophthalmic instruments have utilized this general type of chin-rest design since at least the 19th Century).
 
@@ -58,25 +58,21 @@ This process involves the production of aluminium or steel molds for each of the
 ### Commercially available parts
 
 **1.	Aluminium profile.**
-Extruded aluminium profile is easily available, it’s strong, light weight, easy to attach things to (e.g. eye tracking cameras, 3D-glasses, etc.) and is available in anodized matt black, which reduces reflections. For the purpose of the RestEasy, it is recommended to use either 1x1" or 20x20mm profile from one of the manufacturers listed below:
+Extruded aluminium profile is easily available, it’s strong, light weight, easy to attach things to (e.g. eye tracking cameras, 3D-glasses, etc.) and is available in anodized matt black, which reduces reflections. For the purpose of the RestEasy, it is recommended to use either 1x1" or 30x30mm profile from one of the manufacturers listed below:
 
-### Metric version
+### Metric version (UK / EU)
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
 | ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
-|Misumi       |HSSTB5-2020-600-TPW  | 20x20mm aluminium profile x 600mm, 15mm M5 holes | 2        | $10.38       |
-|Misumi       |HFCB5-2020-B         | Bolt retained black plastic end caps             | 2        | $3.00        |
-|Misumi       |HFAFSTA5             | Slider threaded, 35mm long (accepts M3)          | 2        | $10.13       |
-|Misumi       |NTLF5                | Three lobed knob with M5 tapped hole             | 4        | $2.35        |
+|Misumi       |[HFSB6-3030](https://uk.misumi-ec.com/vona2/detail/110302686450/)           | 30x30mm aluminium profile x 600mm, 15mm M7 tapped holes | 2        | €7.32      |
+|Misumi       |[HFCB6-3030-B](https://uk.misumi-ec.com/vona2/detail/110302253940/)         | Bolt retained black plastic end caps             | 2        | €2.30        |
+|Misumi       |[HNTT6-5](https://uk.misumi-ec.com/vona2/detail/110302610850/)             | T-slot nuts, M5          | 4        | €0.34       |
+|Misumi       |[NTLF5-20](https://uk.misumi-ec.com/vona2/detail/110300518910/)               | Plastic 3-lobed knob with M5 thread 20mm long             | 4        | €        |
+|Misumi       |[NCRM6-30](https://uk.misumi-ec.com/vona2/detail/110300518730/)               | Plastic 4-arm knob with M6 thread, 30mm long | 1        | €2.50       |
+|Misumi       |[NKSF8](https://uk.misumi-ec.com/vona2/detail/110300518370/)               | Plastic 7-arm knob with M8 thread | 2        | €2.05        |
 
 
-|Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
-| ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
-|8020.net     |[20-2020-Black-FB](https://8020.net/shop/20-2020-black-fb.html#)     | 20x20mm black aluminium profile x 600mm, 15mm M5 holes | 2        | $15.77       |
-|McMaster     |[5537T14](https://www.mcmaster.com/#5537t14/=1dcrzkj)         | Snap on black plastic end caps             | 2        | $0.98        |
-|McMaster     |           | Slider threaded, 35mm long (accepts M3)          | 2        |              |
-|McMaster     |           | Three lobed knob with M5 tapped hole             | 4        | $2.35        |
 
-### Imperial version
+### Imperial version (US)
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
 | ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
 |8020.net     |[1010-S-Black-FB](https://8020.net/shop/1010-s-black-fb.html#) | 1x1" black aluminium profile x 24", with tapped 1/4"-20 end holes | 2        | $13.47    |
