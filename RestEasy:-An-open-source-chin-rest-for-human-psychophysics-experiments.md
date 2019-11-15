@@ -66,7 +66,7 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |Misumi       |[HFSB6-3030](https://uk.misumi-ec.com/vona2/detail/110302686450/)           | 30x30mm aluminium profile x 600mm, 15mm M7 tapped holes | 2        | €7.32      |
 |Misumi       |[HFCB6-3030-B](https://uk.misumi-ec.com/vona2/detail/110302253940/)         | Bolt retained black plastic end caps             | 2        | €2.30        |
 |Misumi       |[HNTT6-5](https://uk.misumi-ec.com/vona2/detail/110302610850/)             | T-slot nuts, M5          | 4        | €0.34       |
-|Misumi       |[NTLF5-20](https://uk.misumi-ec.com/vona2/detail/110300518910/)               | Plastic 3-lobed knob with M5 thread 20mm long             | 4        | €        |
+|Misumi       |[NTLF5-20](https://uk.misumi-ec.com/vona2/detail/110300518910/)               | Plastic 3-lobed knob with M5 thread 20mm long             | 4        | €1.60        |
 |Misumi       |[NCRM6-30](https://uk.misumi-ec.com/vona2/detail/110300518730/)               | Plastic 4-arm knob with M6 thread, 30mm long | 1        | €2.50       |
 |Misumi       |[NKSF8](https://uk.misumi-ec.com/vona2/detail/110300518370/)               | Plastic 7-arm knob with M8 thread | 2        | €2.05        |
 
