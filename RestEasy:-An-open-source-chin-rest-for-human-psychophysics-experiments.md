@@ -75,7 +75,7 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |Misumi       |[F420610](https://uk.misumi-ec.com/vona2/detail/221006203556/)               | M6 hex nut | 1        | €1.98        |
 |Misumi       |[ANE8-100](https://uk.misumi-ec.com/vona2/detail/110300247650/)               | M8 threaded rod, 100mm | 2        | €1.40      |
 |Misumi       |[343.3-25-M8-G](https://uk.misumi-ec.com/vona2/detail/221006466850/?KWSearch=levelling%20feet&searchFlow=results2products) | M8 rubber levelling feet | 2   | €5.11        |
-|      |      |          | <b>TOTAL =</b> | <b>€35.98</b>   |
+|      |      |          | <b>TOTAL =</b> | <b>€55.00</b>   |
 
 
 ### Imperial version (US)
