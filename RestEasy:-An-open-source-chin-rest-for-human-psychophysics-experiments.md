@@ -49,7 +49,7 @@ This process involves the production of aluminium or steel molds for each of the
 | ---------- | ------------------ | ------------- | --------- |
 | 3D-print   | [Stratasys](https://www.stratasysdirect.com/)          | ABS           |           |
 | 3D-print   | [Impossible Objects](http://impossible-objects.com/technology/) | Carbon-PEEK   |           |
-| 3D-print   |    |   |    |
+| 3D-print   | [Re3Tech](https://www.re3dtech.com/3d-composites/3d-onyx-rapid-prototyping/)   | Onyx (carbon-fileld nylon)  |    |
 | Cast mold | [FusionPM](www.fusionpm.us) | polyurethane     |      |
 | Cast mold | [QuickParts](www.quickparts.com) | polyurethane     |      |
 | Cast mold | [Protolabs](www.protolabs.com) | polyurethane     |      |
