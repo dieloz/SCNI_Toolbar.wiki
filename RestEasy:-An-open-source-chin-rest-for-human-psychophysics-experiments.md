@@ -20,7 +20,7 @@ In behavioural psychophysics experiments it is often critical for observers to m
 <img src="https://user-images.githubusercontent.com/7523776/47596997-c0375000-d958-11e8-94fc-c534bc2899f9.png"  alt="RestEasy" width="320"/>
 <img src="https://user-images.githubusercontent.com/7523776/47596996-c0375000-d958-11e8-9c59-10a1b2cb8ea6.png"  alt="RestEasy" width="300"/>
 
-Fortunately, it is relatively easy to produce a chin rest of comparable strength and functionality at a fraction of the cost, without compromising aesthetics and with only minimal user assembly required. The open-source _RestEasy_ design is intended for those who lack either the funds, time, or access to a machine shop to design and produce their own chin rest. All component parts can be ordered online (see below) and fall into two categories: 
+Fortunately, it is relatively easy to produce a chin rest of comparable strength and functionality at lower cost, without compromising aesthetics and with only minimal user assembly required. The open-source _RestEasy_ design is intended for those who lack either the funds, time, or access to a machine shop to design and produce their own chin rest. All component parts can be ordered online for around $200 (depending on some options) and fall into two categories: 
 
 **1) Commercially available components**
 These include machined, extruded, black-anodized aluminium profile, fittings, machine screws, plastic knobs, nuts and washers. These are available from many vendors worldwide, but for users based in the US, sources are listed below for [Misumi](https://us.misumi-ec.com/), [8020](https://www.8020.net/), and [McMaster-Carr](https://www.mcmaster.com/).
@@ -28,32 +28,27 @@ These include machined, extruded, black-anodized aluminium profile, fittings, ma
 **2) Custom designed plastic components**
 The design of the custom components was generated in the open-source CAD package [FreeCAD](https://www.freecadweb.org/), and the original file is provided to allow users to make alterations to fit their specific needs. Additionally, .STL (stereolithography) files ready for immediate 3D-printing can be [downloaded](https://www.thingiverse.com/thing:2968729), which can be sent to either your institution's machine shop or your nearest prototype manufacturer/ 3D-printing service (see links below) for production.
 
-The standard version of the _RestEasy_ chin rest clamps to the edge of table surfaces between 0-2" thick, offers adjustable-height chin and forehead rests (up to a maximum determined by the length of aluminum profile used) and is 12" wide. Further variations can be created by editing the CAD file provided.
+The standard version of the _RestEasy_ chin rest clamps to the edge of table surfaces up to 2" thick, offers adjustable-height chin and forehead rests (up to a maximum determined by the length of aluminum profile used) and is 12" (imperial) or 24cm (metric) wide. Further variations can be created by editing the CAD file provided.
 
 ---
 ## Materials
 
 ### Custom produced plastic parts
-There are five custom-designed parts to the RestEasy, that need to be custom manufactured in plastic. The parts can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968729) as stereolithography (.stl) files ready for 3D printing, or the [FreeCAD](https://www.freecadweb.org/) (.FCStd) parametric file for further editing. These plastic parts will be the most expensive components, depending on the availability of local prototyping facilities. Since they will be in contact with participants' chin and forehead, they need to be strong and comfortable against the skin. Here are some options for achieving this in ascending order of cost (and summarized in the table below):
+There are five custom-designed parts to the RestEasy, that need to be custom manufactured in plastic. The parts can be downloaded from [Thingiverse](https://www.thingiverse.com/thing:2968729) as stereolithography (.stl) files ready for 3D printing, or the [FreeCAD](https://www.freecadweb.org/) (.FCStd) parametric file for further editing and export in formats suitable for CNC machining or injection molding. These plastic parts will be the most expensive components, depending on the availability of local prototyping facilities. Since they will be in contact with participants' chin and forehead, they need to be strong and comfortable against the skin. Here are some options for achieving this in ascending order of cost (and summarized in the table below):
 
 **1)	3D printing**
-The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers. If you do not have access to a suitable 3D printer, you can order 3D prints online from prototyping services such as those listed below. When 3D printing load-bearing parts, consider orienting them on the scanner bed such that the axes that will experience the greatest force are orthogonal to the printer's Z-axis.
+The most straightforward and cheapest solution is to print the CAD files directly on a 3D printer. The ideal materials for this purpose are ABS, carbon-filled nylon, or PEEK, although parts in contact with subjects’ skin will benefit from finishing (sanding/ epoxy resin) to create a smooth surface over the 3D printed layers. If you do not have access to a suitable 3D printer, you can order 3D prints online from prototyping services such as those listed below. When 3D printing load-bearing parts, consider orienting them on the scanner bed such that the axes that will experience the greatest force are orthogonal to the printer's Z-axis.
 
 **2)	Cast Urethane molding**
 Cast urethane has material properties similar to hard-tooled production plastics, but is quicker and cheaper than injection molding, making it ideal for low-volume production. High temperature ABS is a good option here for maximum tensile strength and a smooth black finish. The molded components of the commercially available HeadSpot are cast from GT-80R polyurethane, which is also an option.
 
 **3)	Injection molding**
-This process involves the production of aluminium or steel molds for each of the parts, and then injecting plastic into them. As a result, it is a more expensive and time consuming option, but it allows for the use of a wider range of resins. It is only recommended for large batch production. 
+This process involves the production of aluminium or steel molds for each of the parts, and then injecting plastic into them. As a result, it is a more expensive and time consuming option, but it allows for the use of a wider range of resins. It is only recommended for larger batch production. 
 
 | Method     | Company            | Material      | Cost      |
 | ---------- | ------------------ | ------------- | --------- |
-| 3D-print   | [Stratasys](https://www.stratasysdirect.com/)          | ABS           |           |
-| 3D-print   | [Impossible Objects](http://impossible-objects.com/technology/) | Carbon-PEEK   |           |
-| 3D-print   | [Re3Tech](https://www.re3dtech.com/3d-composites/3d-onyx-rapid-prototyping/)   | Onyx (carbon-fileld nylon)  |    |
-| Cast mold | [FusionPM](www.fusionpm.us) | polyurethane     |      |
-| Cast mold | [QuickParts](www.quickparts.com) | polyurethane     |      |
-| Cast mold | [Protolabs](www.protolabs.com) | polyurethane     |      |
-| Injection-molding | []()     | | |
+| 3D-print   | [Re3Tech](https://www.re3dtech.com/3d-composites/3d-onyx-rapid-prototyping/)   | Onyx (carbon-filled nylon)  | $422.32   |
+| 3D-print   | [3Dhubs](https://www.3dhubs.com/manufacture/?technology=3d-printing)   | ABS     |  $266.31  |
 
 ### Commercially available parts
 
