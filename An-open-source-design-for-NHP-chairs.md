@@ -39,13 +39,19 @@ In addition to the t-slot hardware and locking casters needed for the base, a hi
 | [Midwest Steel](https://www.midweststeelsupply.com/store/5052aluminumplate)  | Polycarbonate sheet, 3/8", 12 x 10" | 1       | $21.95      | Seat |
 | [McMaster-Carr]() | Hinge | 1 | | |
 | [McMaster-Carr]() | Latch | 2 | | |
+| [McMaster-Carr](https://www.mcmaster.com/1726a92) | Stainless Steel, 5" pull handles | 2   | $10.06  | Handles |
 | [McMaster-Carr]() | Thumb screws | 5 | | |
 | [McMaster-Carr]() | Bolts | | | |
-| [McMaster-Carr]() | Corner brackets | 2 | | |
-| [McMaster-Carr]() | Base brackets | 2 | | |
-| [8020]() | 15 series, 1x1", 14" long | 8   | $  | Frame struts |
-| [8020]() | 15 series, 1x1", 14" long | 4   | $  | Frame verticals |
-| [8020]() | 15 series, 1x1", corner brackets | 16   | $  | Corner brackets |
-| [8020]() | 15 series, 1x1", casters | 4   | $  | Casters |
-| [8020]() | 15 series, t-slot nuts | 80   | $  | Fasteners |
-| [8020]() | 15 series, t-slot nuts | 80   | $  | Fasteners |
+| [McMaster-Carr](https://www.mcmaster.com/4039t11) | 5086 Aluminum 2x2" corner bracket, 11" long | 2 | $28.73 | base brackets |
+| [McMaster-Carr](https://www.mcmaster.com/4039t14-4039T141) | 5086 Aluminum 1x1" corner bracket, 14" long | 2 | $18.41 | front brackets |
+| [McMaster-Carr](https://www.mcmaster.com/4039t14-4039T141) | 5086 Aluminum 1x1" corner bracket, 14" long | 2 | $18.41 | top brackets |
+| [McMaster-Carr](https://www.mcmaster.com/23085t24) | 5" square stem casters | 2   | $24.25 | Wheels|
+| [McMaster-Carr](https://www.mcmaster.com/23085t34) | 5" square stem casters with brakes | 2   | $35.86 | Wheels|
+| [McMaster-Carr]() | 1/4"-20 bolts, 3/8" | 80   | $  | Fasteners |
+| [8020](https://8020.net/1010.html) | 1010: t-slot profile, 14.5" | 4   | $5.29  | Frame struts |
+| [8020](https://8020.net/1010.html) | 1010: t-slot profile, 16" long | 4   | $5.63  | Frame struts |
+| [8020](https://8020.net/1010.html) | 1010: t-slot profile, 15.5" long | 4   | $5.51  | Frame struts |
+| [8020](https://8020.net/4119.html) | 4119: 2-hole inside corner bracket | 8   | $2.90  | Fasteners |
+| [8020](https://8020.net/4151.html) | 4151: 5-hole corner plate | 8  | $6.30  | Fasteners |
+| [8020](https://8020.net/3382.html) | 10 series t-slot nuts | 80   | $0.21  | Fasteners |
+
