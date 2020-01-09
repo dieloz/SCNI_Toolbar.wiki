@@ -6,7 +6,7 @@ Neuroscientific research in NHPs requires a number of very niche products, which
 Typical NHP chair designs [(McMillan, Bloomsmith & Prescott, 2017)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5621573/) consist of two main parts: a box structure that the animal can climb into and sit in without escaping, and a base structure that is used to elevate the box and is typically on casters to facilitate moving the chair around. The main constraints on the materials and construction of NHP chairs is that they need to be able to withstand the high temperature and pressure of regular cage wash, as well being able to safely contain an adult NHP. However, they also need to be light enough to move around fairly easily and designed with ease of use and the safety of researchers in mind. NHP chairs for use in MRI scanners places additional constraints on material choices and dimensions, which this design is not intended for.
 
 ### Commercial options
-If your lab has the money, it's always nice to buy ready-made solutions so that you can focus on researcher instead of engineering! Here are some commercial options for typical NHP behavioural testing chairs, which cost between $5,200 - $14,000 each:
+If your lab has the money, it's always nice to buy ready-made solutions so that you can focus on research instead of engineering! Here are some commercial options for typical NHP behavioural testing chairs, which cost between $5,200 - $14,000 each:
 * [Crist Instruments](http://www.cristinstrument.com/products/primate-chair)
 * [Rogue Research](https://www.rogue-research.com/veterinary/mri-equipment/)
 * [Plas-Labs](https://www.plas-labs.com/products/animal-care-research/primate-chairs)
