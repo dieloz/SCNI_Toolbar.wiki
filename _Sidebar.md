@@ -45,18 +45,3 @@ alt="Reward" width="30" height="30"/>   [Reward settings](https://github.com/Mon
 * [Spike sorting](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Spike-sorting)
 
 ***
-
-### Procedure Guides
-* [Anesthetized Anatomical MRI]()
-* [Functional MRI]()
-* [NIF Stereo Projector Calibration](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/NIF-Stereo-Projector-Calibration-Guide)
-
-***
-
-### Equipment Designs
-* [EyeLink-DataPixx-Neurophys Interface Box](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/SCNI-Interface-Box)
-* [Head-FIXED Eye-tracking Goggles](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Eye-tracking-with-3D-lenses)
-* [Head-FREE Eye-tracking Goggles](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Head-mounted-eye-tracking-with-3D-lenses)
-* [Microwire Electrodes](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Microwire-Brush-Electrodes)
-* [VR hemispheric dome](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/Virtual-Reality-Hemispheric-Dome)
-* [RestEasy: human chin rest](https://github.com/MonkeyGone2Heaven/SCNI_Toolbar/wiki/RestEasy:-An-open-source-chin-rest-for-human-psychophysics-experiments)
