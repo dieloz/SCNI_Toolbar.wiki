@@ -6,17 +6,13 @@
 * [Assembly](#assembly)
      * [Finishing 3D-printed parts](#finishing-3D-printed-parts)
      * [Part assembly](#part-assembly)
-
 ---
 ### Summary
-
 In behavioural psychophysics experiments it is often critical for observers to maintain a stable head position in relation to the stimulus, both within and across experimental sessions. Further, behavioural performance can be significantly affected by attention and fatigue, so it is important to ensure that observers remain as comfortable as possible throughout an experiment. However, there are few commercially available options for chin rests, and -being a specialist item- those that do exist are often substantially overpriced:
 * The [Headspot](https://www.opt.uh.edu/research/uhcotech/headspot/) from the University of Houston’s School of Optometry is a popular and elegantly designed solution, but at $600 (for the basic version, plus $100 for size modifications and up to $300 for shipping) it is not particularly economical, especially for labs that require multiple chin rests. 
 * Similarly, the 'Tower Mount' from [SR Research](https://www.sr-research.com/products/eyelink-1000-plus/) ($600) integrates EyeLink video-based eye tracking into a chin rest, but is excessively priced.
 * Lighter weight chin rests such as those from [Richmond Products](https://www.good-lite.com/Details.cfm?ProdID=1053) ($247), which are intended for ophthalmic use (where the patient typically remains still) may be too flimsy for extended use in a behavioural psychophysics setting. 
-
 (Disclaimer: Ophthalmic instruments have utilized this general type of chin-rest design since at least the 19th Century).
-
 <img src="https://user-images.githubusercontent.com/7523776/47596997-c0375000-d958-11e8-94fc-c534bc2899f9.png"  alt="RestEasy" width="320"/>
 <img src="https://user-images.githubusercontent.com/7523776/47596996-c0375000-d958-11e8-9c59-10a1b2cb8ea6.png"  alt="RestEasy" width="300"/>
 
@@ -54,7 +50,6 @@ This process involves the production of aluminium or steel molds for each of the
 
 **1.	Aluminium profile.**
 Extruded aluminium profile is easily available, it’s strong, light weight, easy to attach things to (e.g. eye tracking cameras, 3D-glasses, etc.) and is available in anodized matt black, which reduces reflections. For the purpose of the RestEasy, it is recommended to use either 1x1" or 30x30mm profile from one of the manufacturers listed below:
-
 ### Metric version (UK / EU)
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
 | ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
@@ -71,8 +66,6 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |Misumi       |[ANE8-100](https://uk.misumi-ec.com/vona2/detail/110300247650/)               | M8 threaded rod, 100mm | 2        | €1.40      |
 |Misumi       |[343.3-25-M8-G](https://uk.misumi-ec.com/vona2/detail/221006466850/?KWSearch=levelling%20feet&searchFlow=results2products) | M8 rubber levelling feet | 2   | €5.11        |
 |      |      |          | <b>TOTAL =</b> | <b>€55.00</b>   |
-
-
 ### Imperial version (US)
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
 | ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
@@ -88,28 +81,18 @@ Extruded aluminium profile is easily available, it’s strong, light weight, eas
 |McMaster    | [98750a070](https://www.mcmaster.com/98750a070) | 4", 3/8"-16 threaded steel rod | 2 | $2.10 |
 |McMaster    |[90101A243](https://www.mcmaster.com/#90101a243/=1dds6md) | Thin lock nuts, 3/8"-16 thread, pack of 25 | 1  | $6.23 | 
 |      |      |          | <b>TOTAL =</b> | <b>$76.78</b>   |
-
 ### Optional Extras
-
 |Manufacturer |Part #               | Description                                      | Quantity | Price (each) |
 | ----------- | ------------------- | ------------------------------------------------ | -------- | ------------ |
 |McMaster     |[93762A100](https://www.mcmaster.com/#93762a100/=1ddrxz7) | 1/4" Black-Oxide Steel Sleeve Washer | 4  | $6.35  |
-
 ---
 ## Assembly
-
 ### Finishing 3D-printed parts
 Depending on the 3D-printing method used, some parts may have expanded or contracted. Additionally, some surfaces may have a rough laminar structure with high friction. To ensure a good fit and minimize mechanical resistance between parts, it may therefore be necessary to manually finish some surfaces. For smoothing surfaces or removing material, sanding and/or filing may help. All of the holes in the plastic parts of this design are through-holes, meaning that they should be big enough for the corresponding threaded parts to pass through easily with little friction. Check the fit of all parts before assembly and if necessary, drill the holes to enlarge them.
-
-
 ### Part assembly
 **1. Clamps.** Each of the aluminium profile pieces should have a tapped hole (1/4"-20 thread) 1.5" deep at one end. Insert this end into the square slot on top of the plastic clamp. Insert a 1/4"-20 button head hex screw through the corresponding sized washer, and then up through the hole in the top half of the plastic clamp and screw into the aluminum profile. Next, insert the 3/8"-16 threaded steel rod through the hole in the lower half of the plastic clamp and through a 3/8"-16 hex nut, before screwing on one of the leveling feet. On the lower end of the rod, attach the plastic 5-arm knob. You may wish to place a small drop of super glue around the outer surface of the 3/8"-16 hex nut, just to secure it in place, but be careful not to get any glue on the thread. Repeat this process for the other half of the stand.
-
 **2. Chin rest.** Slide the 1/4"-20 hex nut into the small slot on the side of the chin rest cup that faces the subject. You may need to remove any 3D-printer support materials from inside this slot before hand. You will need to jiggle the hex nut around a little until it's lined up with the hole in the base of the chin cup. Next, line up the groove on the bottom of the chin cup with the groove on the horizontal chin rest support bar. Insert the threaded plastic 4-arm knob through the slot in the chin rest support bar and into the hole in the base of the chin rest cup. With the hex nut lined up, screw the 4-arm knob into it.
-
 **3. Side posts.** For each side of each horizontal support bar, insert one of the plastic 3-arm knobs through the hole on the outer side. On the inside of the post slot, screw the 3-arm knob thread loosely into a slide in T-nut. Next, insert the aluminium profile posts into the post holes, lining the T-nut up with the T-slot of the profile. Once both sides of both horizontal bars are inserted, attach the plastic end caps to the ends of the aluminium profile.
-
 ---
 ### Alternative constructions
-
 One modification that may reduce cost is to use off-the-shelf table clamps designed for microphones (typically with 5/8"-27 threads). Clamps such as the [K&M 270](https://www.bhphotovideo.com/c/product/534714-REG/K_M_23700_500_55_237B_Table_Clamp_Black.html) are sturdily constructed from steel, clamp surfaces up to 1.75" thick and are reasonably priced. Commercially available 5/8"-27 to 1/4"-20 adapters are available, but are typically made from softer metals that will not be strong enough to attach the T-slotted vertical posts to these clamps. We therefore recommend using a [steel adapter](https://www.amazon.com/YUNAWU-Threaded-Female-Adapter-Stainless/dp/B07DLMB3VS).
